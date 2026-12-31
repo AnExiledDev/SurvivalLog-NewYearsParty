@@ -1,0 +1,809 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "NewYearsParty.about.Name": {
+      "en": "New Year's Party",
+      "zh": "新年派对",
+      "text": "New Year's Party"
+    },
+    "NewYearsParty.about.Description": {
+      "en": "Adds New Year and Chinese New Year decorations to Home Decor, with working fireworks, sparklers, wallpapers and floors.",
+      "zh": "为家居装饰新增新年和春节装饰，包括可以点燃的烟花、仙女棒，以及墙纸和地板。",
+      "text": "Home Decor에 새해와 춘절 장식을 더합니다. 불을 붙일 수 있는 불꽃놀이, 스파클러, 벽지와 바닥도 있습니다."
+    },
+    "NewYearsParty.Texts.LightIt": {
+      "en": "Light it",
+      "zh": "点燃",
+      "text": "점화"
+    },
+    "NewYearsParty.Texts.LightItTip": {
+      "en": "Set it off. You can light it again as often as you like.",
+      "zh": "点燃它，想点多少次都可以。",
+      "text": "불을 붙입니다. 몇 번이든 다시 켤 수 있습니다."
+    },
+    "NewYearsParty.Texts.LightingIt": {
+      "en": "Lighting it",
+      "zh": "正在点燃",
+      "text": "점화 중"
+    },
+    "NewYearsParty.Texts.PaperUse": {
+      "en": "Put it up in the Renovation tab of Planning Mode. It is paid for in scraps.",
+      "zh": "在规划模式的「装修」页签中使用，用废料支付。",
+      "text": "계획 모드의 리모델링 탭에서 사용하세요. 비용은 폐자재로 냅니다."
+    },
+    "NewYearsParty.Texts.WallPrice": {
+      "en": "Each wall costs {0} Scrap Paper",
+      "zh": "每面墙需要 {0} 个纸片",
+      "text": "벽 하나당 종잇조각 {0}개"
+    },
+    "NewYearsParty.Texts.FloorPrice": {
+      "en": "Each floor costs {0} Wood Chips",
+      "zh": "每块地板需要 {0} 个木片",
+      "text": "바닥 하나당 나무 조각 {0}개"
+    },
+    "NewYearsParty.Texts.Midnight": {
+      "en": "Midnight",
+      "zh": "午夜",
+      "text": "자정"
+    },
+    "NewYearsParty.Texts.Lunar": {
+      "en": "Chinese New Year",
+      "zh": "春节",
+      "text": "춘절"
+    },
+    "NewYearsParty.Pieces.backdrop.Name": {
+      "en": "Photo Corner",
+      "zh": "拍照角",
+      "text": "포토존"
+    },
+    "NewYearsParty.Pieces.backdrop.Description": {
+      "en": "A backdrop for party photos.",
+      "zh": "派对拍照用的背景。",
+      "text": "파티 사진을 찍는 배경입니다."
+    },
+    "NewYearsParty.Pieces.ball.Name": {
+      "en": "Midnight Ball",
+      "zh": "午夜水晶球",
+      "text": "자정의 공"
+    },
+    "NewYearsParty.Pieces.ball.Description": {
+      "en": "The ball that drops at midnight, on its own stand.",
+      "zh": "跨年零点落下的水晶球，带支架。",
+      "text": "자정에 떨어지는 새해맞이 공입니다. 받침대가 있습니다."
+    },
+    "NewYearsParty.Pieces.balloons2027.Name": {
+      "en": "2027 Foil Balloons",
+      "zh": "2027铝箔气球",
+      "text": "2027 은박 풍선"
+    },
+    "NewYearsParty.Pieces.balloons2027.Description": {
+      "en": "Shiny balloons that spell out the year.",
+      "zh": "拼成年份的闪亮气球。",
+      "text": "올해 숫자를 만드는 반짝이는 풍선입니다."
+    },
+    "NewYearsParty.Pieces.blossom.Name": {
+      "en": "Plum Blossom Vase",
+      "zh": "梅花瓶",
+      "text": "매화 꽃병"
+    },
+    "NewYearsParty.Pieces.blossom.Description": {
+      "en": "Tall plum branches in a vase.",
+      "zh": "高高的梅枝插在花瓶里。",
+      "text": "꽃병에 꽂은 긴 매화 가지입니다."
+    },
+    "NewYearsParty.Pieces.bucket.Name": {
+      "en": "Champagne on Ice",
+      "zh": "冰镇香槟",
+      "text": "얼음 통 샴페인"
+    },
+    "NewYearsParty.Pieces.bucket.Description": {
+      "en": "A cold bottle in a bucket of ice.",
+      "zh": "冰桶里镇着一瓶香槟。",
+      "text": "얼음 통에 담긴 차가운 샴페인입니다."
+    },
+    "NewYearsParty.Pieces.bunch.Name": {
+      "en": "Balloon Bunch",
+      "zh": "气球束",
+      "text": "풍선 다발"
+    },
+    "NewYearsParty.Pieces.bunch.Description": {
+      "en": "A bunch of balloons on ribbons.",
+      "zh": "一束系着丝带的气球。",
+      "text": "리본에 묶은 풍선 다발입니다."
+    },
+    "NewYearsParty.Pieces.bunting.Name": {
+      "en": "Letter Bunting",
+      "zh": "字母挂旗",
+      "text": "글자 가랜드"
+    },
+    "NewYearsParty.Pieces.bunting.Description": {
+      "en": "A string of letters for the wall.",
+      "zh": "挂在墙上的一串字母。",
+      "text": "벽에 거는 글자 장식입니다."
+    },
+    "NewYearsParty.Pieces.bunting.Look1": {
+      "en": "Happy New Year",
+      "zh": "新年快乐",
+      "text": "새해 복 많이 받으세요"
+    },
+    "NewYearsParty.Pieces.bunting.Look2": {
+      "en": "Hello 2027",
+      "zh": "你好2027",
+      "text": "안녕 2027"
+    },
+    "NewYearsParty.Pieces.bunting.Look3": {
+      "en": "Cheers",
+      "zh": "干杯",
+      "text": "건배"
+    },
+    "NewYearsParty.Pieces.bunting.Look4": {
+      "en": "Still Alive",
+      "zh": "我还活着",
+      "text": "아직 살아 있음"
+    },
+    "NewYearsParty.Pieces.candybox.Name": {
+      "en": "Candy Box and Tangerines",
+      "zh": "糖果盒和橘子",
+      "text": "사탕 상자와 귤"
+    },
+    "NewYearsParty.Pieces.candybox.Description": {
+      "en": "Sweets for visitors, with tangerines for luck.",
+      "zh": "招待客人的糖果，配上讨吉利的橘子。",
+      "text": "손님용 과자와 복을 부르는 귤입니다."
+    },
+    "NewYearsParty.Pieces.clock.Name": {
+      "en": "Countdown Clock",
+      "zh": "倒计时钟",
+      "text": "카운트다운 시계"
+    },
+    "NewYearsParty.Pieces.clock.Description": {
+      "en": "A big clock with the hands close to midnight.",
+      "zh": "指针快到零点的大钟。",
+      "text": "바늘이 자정에 가까운 큰 시계입니다."
+    },
+    "NewYearsParty.Pieces.couplets.Name": {
+      "en": "Spring Couplets",
+      "zh": "春联",
+      "text": "춘련"
+    },
+    "NewYearsParty.Pieces.couplets.Description": {
+      "en": "Red paper with good wishes, to hang around a door.",
+      "zh": "写着吉祥话的红纸，贴在门边。",
+      "text": "문 둘레에 붙이는, 덕담을 적은 붉은 종이입니다."
+    },
+    "NewYearsParty.Pieces.couplets.Look1": {
+      "en": "Good Fortune",
+      "zh": "福运",
+      "text": "행운"
+    },
+    "NewYearsParty.Pieces.couplets.Look2": {
+      "en": "Safe Travels",
+      "zh": "平安",
+      "text": "평안"
+    },
+    "NewYearsParty.Pieces.couplets.Look3": {
+      "en": "Year of the Goat",
+      "zh": "羊年",
+      "text": "양의 해"
+    },
+    "NewYearsParty.Pieces.crackers.Name": {
+      "en": "Firecracker String",
+      "zh": "鞭炮串",
+      "text": "폭죽 줄"
+    },
+    "NewYearsParty.Pieces.crackers.Description": {
+      "en": "A long string of red firecrackers. Only for show.",
+      "zh": "长长一串红鞭炮，只作装饰。",
+      "text": "붉은 폭죽을 길게 엮은 줄입니다. 장식용입니다."
+    },
+    "NewYearsParty.Pieces.disco.Name": {
+      "en": "Mirror Ball",
+      "zh": "镜面球",
+      "text": "미러볼"
+    },
+    "NewYearsParty.Pieces.disco.Description": {
+      "en": "Turns slowly and throws spots of light around the room.",
+      "zh": "慢慢转动，把光点洒满房间。",
+      "text": "천천히 돌면서 방 안에 빛 조각을 뿌립니다."
+    },
+    "NewYearsParty.Pieces.disco.Look1": {
+      "en": "Party Colors",
+      "zh": "派对彩光",
+      "text": "파티 색"
+    },
+    "NewYearsParty.Pieces.disco.Look2": {
+      "en": "White Light",
+      "zh": "白光",
+      "text": "흰빛"
+    },
+    "NewYearsParty.Pieces.disco.Look3": {
+      "en": "Warm Gold",
+      "zh": "暖金",
+      "text": "따뜻한 금빛"
+    },
+    "NewYearsParty.Pieces.disco.Look4": {
+      "en": "Ice Blue",
+      "zh": "冰蓝",
+      "text": "얼음 파랑"
+    },
+    "NewYearsParty.Pieces.dragon.Name": {
+      "en": "Festival Dragon",
+      "zh": "舞龙",
+      "text": "축제 용"
+    },
+    "NewYearsParty.Pieces.dragon.Description": {
+      "en": "A long dragon with a full mane, for the wall.",
+      "zh": "鬃毛浓密的长龙，挂在墙上。",
+      "text": "갈기가 풍성한 긴 용입니다. 벽에 겁니다."
+    },
+    "NewYearsParty.Pieces.dumplings.Name": {
+      "en": "Dumpling Table",
+      "zh": "饺子桌",
+      "text": "만두 식탁"
+    },
+    "NewYearsParty.Pieces.dumplings.Description": {
+      "en": "A table set for wrapping and eating dumplings.",
+      "zh": "摆好了，可以包饺子、吃饺子的桌子。",
+      "text": "만두를 빚고 먹을 수 있게 차린 식탁입니다."
+    },
+    "NewYearsParty.Pieces.envelopes.Name": {
+      "en": "Red Envelopes",
+      "zh": "红包",
+      "text": "훙바오"
+    },
+    "NewYearsParty.Pieces.envelopes.Description": {
+      "en": "Red envelopes for luck.",
+      "zh": "讨个好彩头的红包。",
+      "text": "행운을 비는 붉은 봉투입니다."
+    },
+    "NewYearsParty.Pieces.envelopes.Look1": {
+      "en": "On Strings",
+      "zh": "挂串",
+      "text": "줄에 매단 것"
+    },
+    "NewYearsParty.Pieces.envelopes.Look2": {
+      "en": "Wreath",
+      "zh": "花环",
+      "text": "화환"
+    },
+    "NewYearsParty.Pieces.fan.Name": {
+      "en": "Painted Fan",
+      "zh": "彩绘折扇",
+      "text": "그림 부채"
+    },
+    "NewYearsParty.Pieces.fan.Description": {
+      "en": "An open paper fan with a painting on it.",
+      "zh": "展开的彩绘纸扇。",
+      "text": "그림이 그려진, 펼친 종이부채입니다."
+    },
+    "NewYearsParty.Pieces.fans.Name": {
+      "en": "Paper Fan Wall",
+      "zh": "纸扇花墙",
+      "text": "종이 부채 벽 장식"
+    },
+    "NewYearsParty.Pieces.fans.Description": {
+      "en": "Round paper fans in party colors.",
+      "zh": "派对配色的圆形纸扇花。",
+      "text": "파티 색의 둥근 종이 부채입니다."
+    },
+    "NewYearsParty.Pieces.firework.Name": {
+      "en": "Firework Wall Art",
+      "zh": "烟花墙饰",
+      "text": "불꽃 벽 장식"
+    },
+    "NewYearsParty.Pieces.firework.Description": {
+      "en": "Metal bursts, like fireworks on the wall.",
+      "zh": "像烟花一样绽开的金属墙饰。",
+      "text": "벽에 터진 불꽃놀이 같은 금속 장식입니다."
+    },
+    "NewYearsParty.Pieces.fountain.Name": {
+      "en": "Fountain",
+      "zh": "喷花烟花",
+      "text": "분수 불꽃"
+    },
+    "NewYearsParty.Pieces.fountain.Description": {
+      "en": "Light it and it sprays sparks. You can light it again.",
+      "zh": "点燃后喷出火花，可以反复点。",
+      "text": "불을 붙이면 불꽃을 뿜습니다. 다시 켤 수 있습니다."
+    },
+    "NewYearsParty.Pieces.fountain.Look1": {
+      "en": "Gold",
+      "zh": "金色",
+      "text": "금색"
+    },
+    "NewYearsParty.Pieces.fountain.Look2": {
+      "en": "Silver",
+      "zh": "银色",
+      "text": "은색"
+    },
+    "NewYearsParty.Pieces.fountain.Look3": {
+      "en": "Peacock",
+      "zh": "孔雀蓝",
+      "text": "공작색"
+    },
+    "NewYearsParty.Pieces.fountain.Look4": {
+      "en": "Red and Gold",
+      "zh": "红金",
+      "text": "빨강과 금색"
+    },
+    "NewYearsParty.Pieces.fringe.Name": {
+      "en": "Foil Fringe Curtain",
+      "zh": "铝箔流苏帘",
+      "text": "은박 술 커튼"
+    },
+    "NewYearsParty.Pieces.fringe.Description": {
+      "en": "A shiny curtain of thin foil strips.",
+      "zh": "细细的铝箔条做成的闪亮帘子。",
+      "text": "얇은 은박 띠로 만든 반짝이는 커튼입니다."
+    },
+    "NewYearsParty.Pieces.fu.Name": {
+      "en": "Fortune Diamond",
+      "zh": "福字",
+      "text": "복자 장식"
+    },
+    "NewYearsParty.Pieces.fu.Description": {
+      "en": "The sign for good fortune.",
+      "zh": "代表福气的福字。",
+      "text": "복을 뜻하는 글자입니다."
+    },
+    "NewYearsParty.Pieces.fu.Look1": {
+      "en": "Upside Down",
+      "zh": "倒福",
+      "text": "거꾸로"
+    },
+    "NewYearsParty.Pieces.fu.Look2": {
+      "en": "Upright",
+      "zh": "正福",
+      "text": "똑바로"
+    },
+    "NewYearsParty.Pieces.fu.Look3": {
+      "en": "Goat",
+      "zh": "羊年福",
+      "text": "양"
+    },
+    "NewYearsParty.Pieces.garland.Name": {
+      "en": "Balloon Arch",
+      "zh": "气球拱门",
+      "text": "풍선 아치"
+    },
+    "NewYearsParty.Pieces.garland.Description": {
+      "en": "A big arch of balloons to walk under.",
+      "zh": "可以从下面走过的大气球拱门。",
+      "text": "아래로 지나갈 수 있는 큰 풍선 아치입니다."
+    },
+    "NewYearsParty.Pieces.goat.Name": {
+      "en": "Lucky Goat",
+      "zh": "吉祥羊",
+      "text": "행운의 양"
+    },
+    "NewYearsParty.Pieces.goat.Description": {
+      "en": "A small goat for the Year of the Goat.",
+      "zh": "羊年的小羊摆件。",
+      "text": "양의 해를 맞는 작은 양 장식입니다."
+    },
+    "NewYearsParty.Pieces.hats.Name": {
+      "en": "Party Hats and Horns",
+      "zh": "派对帽和喇叭",
+      "text": "파티 모자와 나팔"
+    },
+    "NewYearsParty.Pieces.hats.Description": {
+      "en": "Paper hats and horns for the countdown.",
+      "zh": "倒数时用的纸帽和喇叭。",
+      "text": "카운트다운에 쓰는 종이 모자와 나팔입니다."
+    },
+    "NewYearsParty.Pieces.knot.Name": {
+      "en": "Lucky Knot",
+      "zh": "中国结",
+      "text": "행운의 매듭"
+    },
+    "NewYearsParty.Pieces.knot.Description": {
+      "en": "A red cord knot with a tassel.",
+      "zh": "带流苏的红绳结。",
+      "text": "술이 달린 붉은 끈 매듭입니다."
+    },
+    "NewYearsParty.Pieces.kumquat.Name": {
+      "en": "Kumquat Tree",
+      "zh": "金桔树",
+      "text": "금귤나무"
+    },
+    "NewYearsParty.Pieces.kumquat.Description": {
+      "en": "A potted tree full of small orange fruit.",
+      "zh": "结满小金桔的盆栽。",
+      "text": "작은 주황색 열매가 가득 달린 화분 나무입니다."
+    },
+    "NewYearsParty.Pieces.lantern.Name": {
+      "en": "Red Lantern",
+      "zh": "红灯笼",
+      "text": "홍등"
+    },
+    "NewYearsParty.Pieces.lantern.Description": {
+      "en": "A round red lantern that glows.",
+      "zh": "会发光的圆红灯笼。",
+      "text": "빛나는 둥근 홍등입니다."
+    },
+    "NewYearsParty.Pieces.lantern.Look1": {
+      "en": "Fortune",
+      "zh": "福",
+      "text": "복"
+    },
+    "NewYearsParty.Pieces.lantern.Look2": {
+      "en": "Spring",
+      "zh": "春",
+      "text": "봄"
+    },
+    "NewYearsParty.Pieces.lantern.Look3": {
+      "en": "Double Joy",
+      "zh": "囍",
+      "text": "쌍희"
+    },
+    "NewYearsParty.Pieces.lanternrow.Name": {
+      "en": "Lantern Trio",
+      "zh": "三联灯笼",
+      "text": "홍등 세 개"
+    },
+    "NewYearsParty.Pieces.lanternrow.Description": {
+      "en": "Three red lanterns in a row.",
+      "zh": "一排三个红灯笼。",
+      "text": "한 줄로 걸린 홍등 세 개입니다."
+    },
+    "NewYearsParty.Pieces.lion.Name": {
+      "en": "Lion Dance Head",
+      "zh": "舞狮头",
+      "text": "사자춤 머리"
+    },
+    "NewYearsParty.Pieces.lion.Description": {
+      "en": "A lion dance head with fur and a painted face.",
+      "zh": "毛茸茸的彩绘舞狮头。",
+      "text": "털이 있고 얼굴을 칠한 사자춤 머리입니다."
+    },
+    "NewYearsParty.Pieces.luckcurtain.Name": {
+      "en": "Lucky Door Curtain",
+      "zh": "吉祥门帘",
+      "text": "행운의 문 커튼"
+    },
+    "NewYearsParty.Pieces.luckcurtain.Description": {
+      "en": "A curtain to hang in a doorway.",
+      "zh": "挂在门口的帘子。",
+      "text": "문간에 거는 커튼입니다."
+    },
+    "NewYearsParty.Pieces.luckcurtain.Look2": {
+      "en": "Two Fish",
+      "zh": "双鱼",
+      "text": "물고기 두 마리"
+    },
+    "NewYearsParty.Pieces.luckcurtain.Look3": {
+      "en": "Beads and Coins",
+      "zh": "珠串铜钱",
+      "text": "구슬과 동전"
+    },
+    "NewYearsParty.Pieces.luckrug.Name": {
+      "en": "Lucky Rug",
+      "zh": "吉祥地毯",
+      "text": "행운의 러그"
+    },
+    "NewYearsParty.Pieces.luckrug.Description": {
+      "en": "A red rug with a gold pattern.",
+      "zh": "金色花纹的红地毯。",
+      "text": "금색 무늬가 있는 붉은 러그입니다."
+    },
+    "NewYearsParty.Pieces.luckrug.Look2": {
+      "en": "Round Spring",
+      "zh": "团圆春字",
+      "text": "둥근 봄"
+    },
+    "NewYearsParty.Pieces.moneytree.Name": {
+      "en": "Money Tree",
+      "zh": "摇钱树",
+      "text": "돈나무"
+    },
+    "NewYearsParty.Pieces.moneytree.Description": {
+      "en": "A little tree with gold coins for leaves.",
+      "zh": "叶子是金币的小树。",
+      "text": "잎이 금화인 작은 나무입니다."
+    },
+    "NewYearsParty.Pieces.papercut.Name": {
+      "en": "Paper Cut Window Art",
+      "zh": "窗花",
+      "text": "창문 종이 공예"
+    },
+    "NewYearsParty.Pieces.papercut.Description": {
+      "en": "Red paper cut into a fine pattern.",
+      "zh": "剪出精细图案的红纸。",
+      "text": "섬세한 무늬로 오린 붉은 종이입니다."
+    },
+    "NewYearsParty.Pieces.papercut.Look3": {
+      "en": "Flower",
+      "zh": "花",
+      "text": "꽃"
+    },
+    "NewYearsParty.Pieces.partytable.Name": {
+      "en": "Party Table",
+      "zh": "派对桌",
+      "text": "파티 테이블"
+    },
+    "NewYearsParty.Pieces.partytable.Description": {
+      "en": "Snacks and drinks for the whole home.",
+      "zh": "招待全家的点心和饮料。",
+      "text": "온 가족이 먹을 간식과 음료입니다."
+    },
+    "NewYearsParty.Pieces.poppers.Name": {
+      "en": "Confetti on the Floor",
+      "zh": "满地彩纸",
+      "text": "바닥에 흩어진 색종이"
+    },
+    "NewYearsParty.Pieces.poppers.Description": {
+      "en": "What the floor looks like after midnight.",
+      "zh": "零点过后地板的样子。",
+      "text": "자정이 지난 뒤의 바닥입니다."
+    },
+    "NewYearsParty.Pieces.rockets.Name": {
+      "en": "Rocket Box",
+      "zh": "烟花箱",
+      "text": "로켓 불꽃 상자"
+    },
+    "NewYearsParty.Pieces.rockets.Description": {
+      "en": "Shoots rockets that burst in the sky. Best outdoors.",
+      "zh": "发射升空绽放的烟花，最好放在户外。",
+      "text": "하늘에서 터지는 로켓을 쏩니다. 실외에 두는 것이 좋습니다."
+    },
+    "NewYearsParty.Pieces.rockets.Look1": {
+      "en": "Full Show",
+      "zh": "完整表演",
+      "text": "전체 공연"
+    },
+    "NewYearsParty.Pieces.rockets.Look2": {
+      "en": "Gold Willow",
+      "zh": "金柳",
+      "text": "금빛 버드나무"
+    },
+    "NewYearsParty.Pieces.rockets.Look3": {
+      "en": "Lunar Red",
+      "zh": "新春红",
+      "text": "설날 빨강"
+    },
+    "NewYearsParty.Pieces.sparklers.Name": {
+      "en": "Sparklers",
+      "zh": "仙女棒",
+      "text": "스파클러"
+    },
+    "NewYearsParty.Pieces.sparklers.Description": {
+      "en": "Light them and people nearby wave sparklers too.",
+      "zh": "点燃后，附近的人也会挥起仙女棒。",
+      "text": "불을 붙이면 근처 사람들도 스파클러를 흔듭니다."
+    },
+    "NewYearsParty.Pieces.sparklers.Look1": {
+      "en": "In a Jar",
+      "zh": "罐装",
+      "text": "병에 담긴 것"
+    },
+    "NewYearsParty.Pieces.sparklers.Look2": {
+      "en": "Heart",
+      "zh": "爱心",
+      "text": "하트"
+    },
+    "NewYearsParty.Pieces.sparklers.Look3": {
+      "en": "Star",
+      "zh": "星星",
+      "text": "별"
+    },
+    "NewYearsParty.Pieces.sparklers.Look4": {
+      "en": "2027",
+      "zh": "2027",
+      "text": "2027"
+    },
+    "NewYearsParty.Pieces.streamers.Name": {
+      "en": "Ceiling Streamers",
+      "zh": "天花板彩带",
+      "text": "천장 색 테이프"
+    },
+    "NewYearsParty.Pieces.streamers.Description": {
+      "en": "Paper streamers across the ceiling.",
+      "zh": "横挂在天花板上的纸彩带。",
+      "text": "천장을 가로지르는 종이 테이프입니다."
+    },
+    "NewYearsParty.Pieces.tower.Name": {
+      "en": "Champagne Tower",
+      "zh": "香槟塔",
+      "text": "샴페인 타워"
+    },
+    "NewYearsParty.Pieces.tower.Description": {
+      "en": "Glasses stacked up and filled to the top.",
+      "zh": "层层叠起、倒得满满的酒杯。",
+      "text": "높이 쌓아 가득 채운 잔입니다."
+    },
+    "NewYearsParty.Pieces.wishes.Name": {
+      "en": "Resolutions Board",
+      "zh": "新年心愿板",
+      "text": "새해 다짐 게시판"
+    },
+    "NewYearsParty.Pieces.wishes.Description": {
+      "en": "Plans for the new year, pinned to a board.",
+      "zh": "钉在板上的新年计划。",
+      "text": "게시판에 꽂아 둔 새해 계획입니다."
+    },
+    "NewYearsParty.Pieces.wishes.Look1": {
+      "en": "Survivor",
+      "zh": "幸存者",
+      "text": "생존자"
+    },
+    "NewYearsParty.Pieces.wishes.Look2": {
+      "en": "Homebody",
+      "zh": "宅家派",
+      "text": "집콕"
+    },
+    "NewYearsParty.Pieces.wreath.Name": {
+      "en": "Bauble Wreath",
+      "zh": "彩球花环",
+      "text": "방울 화환"
+    },
+    "NewYearsParty.Pieces.wreath.Description": {
+      "en": "A wreath of shiny balls.",
+      "zh": "闪亮彩球做的花环。",
+      "text": "반짝이는 방울로 만든 화환입니다."
+    },
+    "NewYearsParty.Papers.Wall.fireworks": {
+      "en": "Midnight Fireworks Wallpaper",
+      "zh": "午夜烟花墙纸",
+      "text": "자정 불꽃놀이 벽지"
+    },
+    "NewYearsParty.Papers.Wall.stars": {
+      "en": "Gold Stars Wallpaper",
+      "zh": "金色星星墙纸",
+      "text": "금색 별 벽지"
+    },
+    "NewYearsParty.Papers.Wall.stripes": {
+      "en": "Party Stripes Wallpaper",
+      "zh": "派对条纹墙纸",
+      "text": "파티 줄무늬 벽지"
+    },
+    "NewYearsParty.Papers.Wall.confetti": {
+      "en": "Confetti Wallpaper",
+      "zh": "彩纸屑墙纸",
+      "text": "색종이 벽지"
+    },
+    "NewYearsParty.Papers.Wall.clocks": {
+      "en": "Countdown Clocks Wallpaper",
+      "zh": "倒计时钟墙纸",
+      "text": "카운트다운 시계 벽지"
+    },
+    "NewYearsParty.Papers.Wall.deco": {
+      "en": "Gold Fans Wallpaper",
+      "zh": "金色扇纹墙纸",
+      "text": "금색 부채 벽지"
+    },
+    "NewYearsParty.Papers.Wall.clouds": {
+      "en": "Lucky Clouds Wallpaper",
+      "zh": "祥云墙纸",
+      "text": "행운의 구름 벽지"
+    },
+    "NewYearsParty.Papers.Wall.lanterns": {
+      "en": "Red Lanterns Wallpaper",
+      "zh": "红灯笼墙纸",
+      "text": "홍등 벽지"
+    },
+    "NewYearsParty.Papers.Wall.blossom": {
+      "en": "Plum Blossom Wallpaper",
+      "zh": "梅花墙纸",
+      "text": "매화 벽지"
+    },
+    "NewYearsParty.Papers.Wall.luck": {
+      "en": "Fortune Wallpaper",
+      "zh": "福字墙纸",
+      "text": "복자 벽지"
+    },
+    "NewYearsParty.Papers.Wall.coins": {
+      "en": "Lucky Coins Wallpaper",
+      "zh": "铜钱墙纸",
+      "text": "행운의 동전 벽지"
+    },
+    "NewYearsParty.Papers.Wall.fish": {
+      "en": "Lucky Fish Wallpaper",
+      "zh": "锦鲤墙纸",
+      "text": "행운의 물고기 벽지"
+    },
+    "NewYearsParty.Papers.Floor.decotile": {
+      "en": "Gold Fan Tile",
+      "zh": "金扇瓷砖",
+      "text": "금색 부채 타일"
+    },
+    "NewYearsParty.Papers.Floor.startile": {
+      "en": "Star Tile",
+      "zh": "星星瓷砖",
+      "text": "별 타일"
+    },
+    "NewYearsParty.Papers.Floor.marble": {
+      "en": "Black and Gold Marble",
+      "zh": "黑金大理石",
+      "text": "검정과 금색 대리석"
+    },
+    "NewYearsParty.Papers.Floor.terrazzo": {
+      "en": "Confetti Terrazzo",
+      "zh": "彩屑水磨石",
+      "text": "색종이 테라초"
+    },
+    "NewYearsParty.Papers.Floor.fretcarpet": {
+      "en": "Red Fret Carpet",
+      "zh": "回纹红地毯",
+      "text": "붉은 회문 카펫"
+    },
+    "NewYearsParty.Papers.Floor.peony": {
+      "en": "Peony Carpet",
+      "zh": "牡丹地毯",
+      "text": "모란 카펫"
+    },
+    "NewYearsParty.Papers.Floor.redwood": {
+      "en": "Red Wood",
+      "zh": "红木地板",
+      "text": "붉은 나무 바닥"
+    },
+    "NewYearsParty.Papers.Floor.jade": {
+      "en": "Jade Tile",
+      "zh": "玉石瓷砖",
+      "text": "옥 타일"
+    },
+    "NewYearsParty.config.Prices.CostPercent": {
+      "en": "What this mod's decorations cost in scraps, as a percent. 50 is half price and 200 is double. Each scrap in the price stays between 1 and 99.",
+      "zh": "本模组的装饰品需要多少废料，按百分比计。50 是半价，200 是双倍。每种废料最少 1 个，最多 99 个。",
+      "text": "이 모드의 장식에 드는 폐자재의 양입니다(퍼센트). 50이면 반값, 200이면 두 배입니다. 폐자재는 종류마다 1개에서 99개 사이로 유지됩니다."
+    },
+    "NewYearsParty.config.Prices.WallpaperScraps": {
+      "en": "How much Scrap Paper each wall costs when you put up one of this mod's wallpapers. 0 makes them free.",
+      "zh": "贴本模组的墙纸时，每面墙需要多少个纸片。0 表示免费。",
+      "text": "이 모드의 벽지를 바를 때 벽 하나에 드는 종잇조각의 수입니다. 0이면 무료입니다."
+    },
+    "NewYearsParty.config.Prices.FloorScraps": {
+      "en": "How many Wood Chips each floor costs when you lay one of this mod's floors. 0 makes them free.",
+      "zh": "铺本模组的地板时，每块地板需要多少个木片。0 表示免费。",
+      "text": "이 모드의 바닥을 깔 때 바닥 하나에 드는 나무 조각의 수입니다. 0이면 무료입니다."
+    },
+    "NewYearsParty.config.Fireworks.FountainSeconds": {
+      "en": "How many seconds a fountain burns once you light it.",
+      "zh": "喷花烟花点燃后燃烧多少秒。",
+      "text": "분수 불꽃에 불을 붙이면 몇 초 동안 타는지 정합니다."
+    },
+    "NewYearsParty.config.Fireworks.SparklerSeconds": {
+      "en": "How many seconds the sparklers burn once you light them. People nearby wave theirs for as long.",
+      "zh": "仙女棒点燃后燃烧多少秒。附近的人也会挥舞同样长的时间。",
+      "text": "스파클러에 불을 붙이면 몇 초 동안 타는지 정합니다. 근처 사람들도 같은 시간 동안 흔듭니다."
+    },
+    "NewYearsParty.config.Fireworks.SparkPercent": {
+      "en": "How many sparks the fireworks draw, as a percent. Lower it if the game slows down while they burn.",
+      "zh": "烟花画出多少火花，按百分比计。放烟花时游戏变卡，可以调低。",
+      "text": "불꽃놀이가 그리는 불꽃의 양입니다(퍼센트). 타는 동안 게임이 느려지면 낮추세요."
+    },
+    "NewYearsParty.config.Fireworks.Volume": {
+      "en": "How loud the fireworks are, as a percent. The game's sound effects volume changes them too. 0 is silent.",
+      "zh": "烟花的音量，按百分比计。也会受游戏音效音量影响。0 为静音。",
+      "text": "불꽃놀이의 소리 크기입니다(퍼센트). 게임의 효과음 크기에도 영향을 받습니다. 0이면 소리가 없습니다."
+    },
+    "NewYearsParty.config.Sparklers.PeopleWave": {
+      "en": "People at home who stand near lit sparklers wave sparklers of their own. It is only for show and does not interrupt what they are doing.",
+      "zh": "家里的人站在点燃的仙女棒附近时，会拿起自己的仙女棒挥舞。只是动作效果，不会打断他们正在做的事。",
+      "text": "켜진 스파클러 근처에 서 있는 집 안 사람들이 자기 스파클러를 흔듭니다. 보여 주기용이며 하던 일을 방해하지 않습니다."
+    },
+    "NewYearsParty.config.Sparklers.WaveMeters": {
+      "en": "How close people have to be to lit sparklers to join in, in meters.",
+      "zh": "离点燃的仙女棒多近的人会一起挥舞，单位是米。",
+      "text": "켜진 스파클러에서 몇 미터 안에 있는 사람이 함께 흔드는지 정합니다."
+    },
+    "NewYearsParty.config.MirrorBall.LightPercent": {
+      "en": "How bright the spots of light from the mirror ball are, as a percent. 0 turns them off.",
+      "zh": "镜面球投出的光点有多亮，按百分比计。0 为关闭。",
+      "text": "미러볼이 뿌리는 빛 조각의 밝기입니다(퍼센트). 0이면 꺼집니다."
+    },
+    "NewYearsParty.config.FurnitureLooks.Enabled": {
+      "en": "Adds two New Year looks for 16 kinds of furniture to the Renovation tab of Planning Mode. They are free. Turning this off puts the furniture in your home back to its normal look.",
+      "zh": "在规划模式的「装修」页签里，为 16 种家具添加两套新年外观，免费使用。关掉此项后，家里的家具会恢复原来的外观。",
+      "text": "계획 모드의 리모델링 탭에 가구 16종의 새해 외형 두 가지를 더합니다. 무료입니다. 끄면 집에 있는 가구가 원래 외형으로 돌아갑니다."
+    },
+    "NewYearsParty.config.Uninstall.UninstallPrep": {
+      "en": "Turn this on before you remove New Year's Party, then load your save. This mod's wallpapers, floors and furniture looks go back to normal. Decorations you placed are saved as the game's Yoga Mats and Collage Photo Frames, so they are already safe. Then save the game, quit, and remove NewYearsParty.dll. LogOutput.log lists what was changed. Turning this off again does not bring the wallpapers, floors and looks back.",
+      "zh": "移除新年派对模组之前请先打开此项，然后读取存档。本模组的墙纸、地板和家具外观会恢复原样。摆好的装饰品本来就按游戏里的瑜伽垫和拼贴相框保存，不受影响。然后存档、退出游戏，再删除 NewYearsParty.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，墙纸、地板和外观也不会变回来。",
+      "text": "New Year's Party를 제거하기 전에 켜고 세이브를 불러오세요. 이 모드의 벽지, 바닥, 가구 외형이 원래대로 돌아갑니다. 설치한 장식은 게임의 요가 매트와 콜라주 액자로 저장되므로 이미 안전합니다. 그다음 게임을 저장하고 종료한 뒤 NewYearsParty.dll을 삭제하세요. 바뀐 내용은 LogOutput.log에 나옵니다. 다시 꺼도 벽지, 바닥, 외형은 되돌아오지 않습니다."
+    }
+  }
+}

@@ -15,7 +15,7 @@ public static class DevCheats
     private const string NotInGame = "load a save first";
 
     [DisplayName("Light every firework\n点燃所有烟花")]
-    [Description("Lights every fountain, rocket box and sparkler piece you have put down, all at once.\n把已摆放的所有喷花、火箭箱和仙女棒同时点燃。")]
+    [Description("Lights every fountain, rocket box and sparkler piece you have put down, all at once.\n把已摆放的所有喷花烟花、烟花箱和仙女棒同时点燃。")]
     public static string LightAll()
     {
         if (GameSingleton.Existing<BattleLogicWorld>()?._AgentManager is not { } agents) return NotInGame;

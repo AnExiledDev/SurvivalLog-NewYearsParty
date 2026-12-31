@@ -1,0 +1,809 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "NewYearsParty.about.Name": {
+      "en": "New Year's Party",
+      "zh": "新年派对",
+      "text": "New Year's Party"
+    },
+    "NewYearsParty.about.Description": {
+      "en": "Adds New Year and Chinese New Year decorations to Home Decor, with working fireworks, sparklers, wallpapers and floors.",
+      "zh": "为家居装饰新增新年和春节装饰，包括可以点燃的烟花、仙女棒，以及墙纸和地板。",
+      "text": "Ajoute à Home Decor des décorations du Nouvel An et du Nouvel An chinois, avec des feux d'artifice à allumer, des cierges magiques, des papiers peints et des sols."
+    },
+    "NewYearsParty.Texts.LightIt": {
+      "en": "Light it",
+      "zh": "点燃",
+      "text": "Allumer"
+    },
+    "NewYearsParty.Texts.LightItTip": {
+      "en": "Set it off. You can light it again as often as you like.",
+      "zh": "点燃它，想点多少次都可以。",
+      "text": "Le met à feu. Vous pouvez le rallumer autant de fois que vous voulez."
+    },
+    "NewYearsParty.Texts.LightingIt": {
+      "en": "Lighting it",
+      "zh": "正在点燃",
+      "text": "Allumage"
+    },
+    "NewYearsParty.Texts.PaperUse": {
+      "en": "Put it up in the Renovation tab of Planning Mode. It is paid for in scraps.",
+      "zh": "在规划模式的「装修」页签中使用，用废料支付。",
+      "text": "S'utilise dans l'onglet Rénovation du mode Planification. Se paie avec des matériaux de récupération."
+    },
+    "NewYearsParty.Texts.WallPrice": {
+      "en": "Each wall costs {0} Scrap Paper",
+      "zh": "每面墙需要 {0} 个纸片",
+      "text": "Par mur, bouts de papier : {0}"
+    },
+    "NewYearsParty.Texts.FloorPrice": {
+      "en": "Each floor costs {0} Wood Chips",
+      "zh": "每块地板需要 {0} 个木片",
+      "text": "Par sol, copeaux de bois : {0}"
+    },
+    "NewYearsParty.Texts.Midnight": {
+      "en": "Midnight",
+      "zh": "午夜",
+      "text": "Minuit"
+    },
+    "NewYearsParty.Texts.Lunar": {
+      "en": "Chinese New Year",
+      "zh": "春节",
+      "text": "Nouvel An chinois"
+    },
+    "NewYearsParty.Pieces.backdrop.Name": {
+      "en": "Photo Corner",
+      "zh": "拍照角",
+      "text": "Coin photo"
+    },
+    "NewYearsParty.Pieces.backdrop.Description": {
+      "en": "A backdrop for party photos.",
+      "zh": "派对拍照用的背景。",
+      "text": "Un décor pour les photos de fête."
+    },
+    "NewYearsParty.Pieces.ball.Name": {
+      "en": "Midnight Ball",
+      "zh": "午夜水晶球",
+      "text": "Boule de minuit"
+    },
+    "NewYearsParty.Pieces.ball.Description": {
+      "en": "The ball that drops at midnight, on its own stand.",
+      "zh": "跨年零点落下的水晶球，带支架。",
+      "text": "La boule qui descend à minuit, sur son support."
+    },
+    "NewYearsParty.Pieces.balloons2027.Name": {
+      "en": "2027 Foil Balloons",
+      "zh": "2027铝箔气球",
+      "text": "Ballons métallisés 2027"
+    },
+    "NewYearsParty.Pieces.balloons2027.Description": {
+      "en": "Shiny balloons that spell out the year.",
+      "zh": "拼成年份的闪亮气球。",
+      "text": "Des ballons brillants qui forment l'année."
+    },
+    "NewYearsParty.Pieces.blossom.Name": {
+      "en": "Plum Blossom Vase",
+      "zh": "梅花瓶",
+      "text": "Vase de prunier en fleurs"
+    },
+    "NewYearsParty.Pieces.blossom.Description": {
+      "en": "Tall plum branches in a vase.",
+      "zh": "高高的梅枝插在花瓶里。",
+      "text": "De hautes branches de prunier dans un vase."
+    },
+    "NewYearsParty.Pieces.bucket.Name": {
+      "en": "Champagne on Ice",
+      "zh": "冰镇香槟",
+      "text": "Champagne au frais"
+    },
+    "NewYearsParty.Pieces.bucket.Description": {
+      "en": "A cold bottle in a bucket of ice.",
+      "zh": "冰桶里镇着一瓶香槟。",
+      "text": "Une bouteille bien froide dans un seau à glace."
+    },
+    "NewYearsParty.Pieces.bunch.Name": {
+      "en": "Balloon Bunch",
+      "zh": "气球束",
+      "text": "Bouquet de ballons"
+    },
+    "NewYearsParty.Pieces.bunch.Description": {
+      "en": "A bunch of balloons on ribbons.",
+      "zh": "一束系着丝带的气球。",
+      "text": "Des ballons attachés à des rubans."
+    },
+    "NewYearsParty.Pieces.bunting.Name": {
+      "en": "Letter Bunting",
+      "zh": "字母挂旗",
+      "text": "Guirlande de lettres"
+    },
+    "NewYearsParty.Pieces.bunting.Description": {
+      "en": "A string of letters for the wall.",
+      "zh": "挂在墙上的一串字母。",
+      "text": "Des lettres sur un fil, à accrocher au mur."
+    },
+    "NewYearsParty.Pieces.bunting.Look1": {
+      "en": "Happy New Year",
+      "zh": "新年快乐",
+      "text": "Bonne année"
+    },
+    "NewYearsParty.Pieces.bunting.Look2": {
+      "en": "Hello 2027",
+      "zh": "你好2027",
+      "text": "Bonjour 2027"
+    },
+    "NewYearsParty.Pieces.bunting.Look3": {
+      "en": "Cheers",
+      "zh": "干杯",
+      "text": "Santé"
+    },
+    "NewYearsParty.Pieces.bunting.Look4": {
+      "en": "Still Alive",
+      "zh": "我还活着",
+      "text": "Toujours en vie"
+    },
+    "NewYearsParty.Pieces.candybox.Name": {
+      "en": "Candy Box and Tangerines",
+      "zh": "糖果盒和橘子",
+      "text": "Boîte de bonbons et mandarines"
+    },
+    "NewYearsParty.Pieces.candybox.Description": {
+      "en": "Sweets for visitors, with tangerines for luck.",
+      "zh": "招待客人的糖果，配上讨吉利的橘子。",
+      "text": "Des bonbons pour les invités et des mandarines pour la chance."
+    },
+    "NewYearsParty.Pieces.clock.Name": {
+      "en": "Countdown Clock",
+      "zh": "倒计时钟",
+      "text": "Horloge du compte à rebours"
+    },
+    "NewYearsParty.Pieces.clock.Description": {
+      "en": "A big clock with the hands close to midnight.",
+      "zh": "指针快到零点的大钟。",
+      "text": "Une grande horloge dont les aiguilles approchent de minuit."
+    },
+    "NewYearsParty.Pieces.couplets.Name": {
+      "en": "Spring Couplets",
+      "zh": "春联",
+      "text": "Sentences du Nouvel An"
+    },
+    "NewYearsParty.Pieces.couplets.Description": {
+      "en": "Red paper with good wishes, to hang around a door.",
+      "zh": "写着吉祥话的红纸，贴在门边。",
+      "text": "Du papier rouge avec des vœux, à accrocher autour d'une porte."
+    },
+    "NewYearsParty.Pieces.couplets.Look1": {
+      "en": "Good Fortune",
+      "zh": "福运",
+      "text": "Bonne fortune"
+    },
+    "NewYearsParty.Pieces.couplets.Look2": {
+      "en": "Safe Travels",
+      "zh": "平安",
+      "text": "Bon voyage"
+    },
+    "NewYearsParty.Pieces.couplets.Look3": {
+      "en": "Year of the Goat",
+      "zh": "羊年",
+      "text": "Année de la Chèvre"
+    },
+    "NewYearsParty.Pieces.crackers.Name": {
+      "en": "Firecracker String",
+      "zh": "鞭炮串",
+      "text": "Guirlande de pétards"
+    },
+    "NewYearsParty.Pieces.crackers.Description": {
+      "en": "A long string of red firecrackers. Only for show.",
+      "zh": "长长一串红鞭炮，只作装饰。",
+      "text": "Une longue guirlande de pétards rouges. Juste pour décorer."
+    },
+    "NewYearsParty.Pieces.disco.Name": {
+      "en": "Mirror Ball",
+      "zh": "镜面球",
+      "text": "Boule à facettes"
+    },
+    "NewYearsParty.Pieces.disco.Description": {
+      "en": "Turns slowly and throws spots of light around the room.",
+      "zh": "慢慢转动，把光点洒满房间。",
+      "text": "Tourne lentement et projette des taches de lumière dans la pièce."
+    },
+    "NewYearsParty.Pieces.disco.Look1": {
+      "en": "Party Colors",
+      "zh": "派对彩光",
+      "text": "Couleurs de fête"
+    },
+    "NewYearsParty.Pieces.disco.Look2": {
+      "en": "White Light",
+      "zh": "白光",
+      "text": "Lumière blanche"
+    },
+    "NewYearsParty.Pieces.disco.Look3": {
+      "en": "Warm Gold",
+      "zh": "暖金",
+      "text": "Or chaud"
+    },
+    "NewYearsParty.Pieces.disco.Look4": {
+      "en": "Ice Blue",
+      "zh": "冰蓝",
+      "text": "Bleu glacé"
+    },
+    "NewYearsParty.Pieces.dragon.Name": {
+      "en": "Festival Dragon",
+      "zh": "舞龙",
+      "text": "Dragon de fête"
+    },
+    "NewYearsParty.Pieces.dragon.Description": {
+      "en": "A long dragon with a full mane, for the wall.",
+      "zh": "鬃毛浓密的长龙，挂在墙上。",
+      "text": "Un long dragon à la crinière fournie, à accrocher au mur."
+    },
+    "NewYearsParty.Pieces.dumplings.Name": {
+      "en": "Dumpling Table",
+      "zh": "饺子桌",
+      "text": "Table à raviolis"
+    },
+    "NewYearsParty.Pieces.dumplings.Description": {
+      "en": "A table set for wrapping and eating dumplings.",
+      "zh": "摆好了，可以包饺子、吃饺子的桌子。",
+      "text": "Une table prête pour plier et manger des raviolis."
+    },
+    "NewYearsParty.Pieces.envelopes.Name": {
+      "en": "Red Envelopes",
+      "zh": "红包",
+      "text": "Enveloppes rouges"
+    },
+    "NewYearsParty.Pieces.envelopes.Description": {
+      "en": "Red envelopes for luck.",
+      "zh": "讨个好彩头的红包。",
+      "text": "Des enveloppes rouges pour la chance."
+    },
+    "NewYearsParty.Pieces.envelopes.Look1": {
+      "en": "On Strings",
+      "zh": "挂串",
+      "text": "Sur des fils"
+    },
+    "NewYearsParty.Pieces.envelopes.Look2": {
+      "en": "Wreath",
+      "zh": "花环",
+      "text": "Couronne"
+    },
+    "NewYearsParty.Pieces.fan.Name": {
+      "en": "Painted Fan",
+      "zh": "彩绘折扇",
+      "text": "Éventail peint"
+    },
+    "NewYearsParty.Pieces.fan.Description": {
+      "en": "An open paper fan with a painting on it.",
+      "zh": "展开的彩绘纸扇。",
+      "text": "Un éventail en papier ouvert, avec une peinture."
+    },
+    "NewYearsParty.Pieces.fans.Name": {
+      "en": "Paper Fan Wall",
+      "zh": "纸扇花墙",
+      "text": "Rosaces en papier"
+    },
+    "NewYearsParty.Pieces.fans.Description": {
+      "en": "Round paper fans in party colors.",
+      "zh": "派对配色的圆形纸扇花。",
+      "text": "Des rosaces en papier aux couleurs de fête."
+    },
+    "NewYearsParty.Pieces.firework.Name": {
+      "en": "Firework Wall Art",
+      "zh": "烟花墙饰",
+      "text": "Déco murale feu d'artifice"
+    },
+    "NewYearsParty.Pieces.firework.Description": {
+      "en": "Metal bursts, like fireworks on the wall.",
+      "zh": "像烟花一样绽开的金属墙饰。",
+      "text": "Des éclats en métal, comme un feu d'artifice au mur."
+    },
+    "NewYearsParty.Pieces.fountain.Name": {
+      "en": "Fountain",
+      "zh": "喷花烟花",
+      "text": "Fontaine"
+    },
+    "NewYearsParty.Pieces.fountain.Description": {
+      "en": "Light it and it sprays sparks. You can light it again.",
+      "zh": "点燃后喷出火花，可以反复点。",
+      "text": "Allumez-la et elle crache des étincelles. Vous pouvez la rallumer."
+    },
+    "NewYearsParty.Pieces.fountain.Look1": {
+      "en": "Gold",
+      "zh": "金色",
+      "text": "Or"
+    },
+    "NewYearsParty.Pieces.fountain.Look2": {
+      "en": "Silver",
+      "zh": "银色",
+      "text": "Argent"
+    },
+    "NewYearsParty.Pieces.fountain.Look3": {
+      "en": "Peacock",
+      "zh": "孔雀蓝",
+      "text": "Paon"
+    },
+    "NewYearsParty.Pieces.fountain.Look4": {
+      "en": "Red and Gold",
+      "zh": "红金",
+      "text": "Rouge et or"
+    },
+    "NewYearsParty.Pieces.fringe.Name": {
+      "en": "Foil Fringe Curtain",
+      "zh": "铝箔流苏帘",
+      "text": "Rideau à franges"
+    },
+    "NewYearsParty.Pieces.fringe.Description": {
+      "en": "A shiny curtain of thin foil strips.",
+      "zh": "细细的铝箔条做成的闪亮帘子。",
+      "text": "Un rideau brillant en fines bandes métallisées."
+    },
+    "NewYearsParty.Pieces.fu.Name": {
+      "en": "Fortune Diamond",
+      "zh": "福字",
+      "text": "Losange porte-bonheur"
+    },
+    "NewYearsParty.Pieces.fu.Description": {
+      "en": "The sign for good fortune.",
+      "zh": "代表福气的福字。",
+      "text": "Le caractère qui porte bonheur."
+    },
+    "NewYearsParty.Pieces.fu.Look1": {
+      "en": "Upside Down",
+      "zh": "倒福",
+      "text": "À l'envers"
+    },
+    "NewYearsParty.Pieces.fu.Look2": {
+      "en": "Upright",
+      "zh": "正福",
+      "text": "À l'endroit"
+    },
+    "NewYearsParty.Pieces.fu.Look3": {
+      "en": "Goat",
+      "zh": "羊年福",
+      "text": "Chèvre"
+    },
+    "NewYearsParty.Pieces.garland.Name": {
+      "en": "Balloon Arch",
+      "zh": "气球拱门",
+      "text": "Arche de ballons"
+    },
+    "NewYearsParty.Pieces.garland.Description": {
+      "en": "A big arch of balloons to walk under.",
+      "zh": "可以从下面走过的大气球拱门。",
+      "text": "Une grande arche de ballons sous laquelle passer."
+    },
+    "NewYearsParty.Pieces.goat.Name": {
+      "en": "Lucky Goat",
+      "zh": "吉祥羊",
+      "text": "Chèvre porte-bonheur"
+    },
+    "NewYearsParty.Pieces.goat.Description": {
+      "en": "A small goat for the Year of the Goat.",
+      "zh": "羊年的小羊摆件。",
+      "text": "Une petite chèvre pour l'année de la Chèvre."
+    },
+    "NewYearsParty.Pieces.hats.Name": {
+      "en": "Party Hats and Horns",
+      "zh": "派对帽和喇叭",
+      "text": "Chapeaux et trompettes de fête"
+    },
+    "NewYearsParty.Pieces.hats.Description": {
+      "en": "Paper hats and horns for the countdown.",
+      "zh": "倒数时用的纸帽和喇叭。",
+      "text": "Des chapeaux en papier et des trompettes pour le compte à rebours."
+    },
+    "NewYearsParty.Pieces.knot.Name": {
+      "en": "Lucky Knot",
+      "zh": "中国结",
+      "text": "Nœud porte-bonheur"
+    },
+    "NewYearsParty.Pieces.knot.Description": {
+      "en": "A red cord knot with a tassel.",
+      "zh": "带流苏的红绳结。",
+      "text": "Un nœud en cordon rouge avec un pompon."
+    },
+    "NewYearsParty.Pieces.kumquat.Name": {
+      "en": "Kumquat Tree",
+      "zh": "金桔树",
+      "text": "Kumquat en pot"
+    },
+    "NewYearsParty.Pieces.kumquat.Description": {
+      "en": "A potted tree full of small orange fruit.",
+      "zh": "结满小金桔的盆栽。",
+      "text": "Un arbuste en pot plein de petits fruits orange."
+    },
+    "NewYearsParty.Pieces.lantern.Name": {
+      "en": "Red Lantern",
+      "zh": "红灯笼",
+      "text": "Lanterne rouge"
+    },
+    "NewYearsParty.Pieces.lantern.Description": {
+      "en": "A round red lantern that glows.",
+      "zh": "会发光的圆红灯笼。",
+      "text": "Une lanterne rouge et ronde qui brille."
+    },
+    "NewYearsParty.Pieces.lantern.Look1": {
+      "en": "Fortune",
+      "zh": "福",
+      "text": "Fortune"
+    },
+    "NewYearsParty.Pieces.lantern.Look2": {
+      "en": "Spring",
+      "zh": "春",
+      "text": "Printemps"
+    },
+    "NewYearsParty.Pieces.lantern.Look3": {
+      "en": "Double Joy",
+      "zh": "囍",
+      "text": "Double bonheur"
+    },
+    "NewYearsParty.Pieces.lanternrow.Name": {
+      "en": "Lantern Trio",
+      "zh": "三联灯笼",
+      "text": "Trio de lanternes"
+    },
+    "NewYearsParty.Pieces.lanternrow.Description": {
+      "en": "Three red lanterns in a row.",
+      "zh": "一排三个红灯笼。",
+      "text": "Trois lanternes rouges alignées."
+    },
+    "NewYearsParty.Pieces.lion.Name": {
+      "en": "Lion Dance Head",
+      "zh": "舞狮头",
+      "text": "Tête de danse du lion"
+    },
+    "NewYearsParty.Pieces.lion.Description": {
+      "en": "A lion dance head with fur and a painted face.",
+      "zh": "毛茸茸的彩绘舞狮头。",
+      "text": "Une tête de lion avec de la fourrure et une face peinte."
+    },
+    "NewYearsParty.Pieces.luckcurtain.Name": {
+      "en": "Lucky Door Curtain",
+      "zh": "吉祥门帘",
+      "text": "Rideau de porte porte-bonheur"
+    },
+    "NewYearsParty.Pieces.luckcurtain.Description": {
+      "en": "A curtain to hang in a doorway.",
+      "zh": "挂在门口的帘子。",
+      "text": "Un rideau à accrocher dans une entrée."
+    },
+    "NewYearsParty.Pieces.luckcurtain.Look2": {
+      "en": "Two Fish",
+      "zh": "双鱼",
+      "text": "Deux poissons"
+    },
+    "NewYearsParty.Pieces.luckcurtain.Look3": {
+      "en": "Beads and Coins",
+      "zh": "珠串铜钱",
+      "text": "Perles et pièces"
+    },
+    "NewYearsParty.Pieces.luckrug.Name": {
+      "en": "Lucky Rug",
+      "zh": "吉祥地毯",
+      "text": "Tapis porte-bonheur"
+    },
+    "NewYearsParty.Pieces.luckrug.Description": {
+      "en": "A red rug with a gold pattern.",
+      "zh": "金色花纹的红地毯。",
+      "text": "Un tapis rouge à motif doré."
+    },
+    "NewYearsParty.Pieces.luckrug.Look2": {
+      "en": "Round Spring",
+      "zh": "团圆春字",
+      "text": "Printemps rond"
+    },
+    "NewYearsParty.Pieces.moneytree.Name": {
+      "en": "Money Tree",
+      "zh": "摇钱树",
+      "text": "Arbre à pièces"
+    },
+    "NewYearsParty.Pieces.moneytree.Description": {
+      "en": "A little tree with gold coins for leaves.",
+      "zh": "叶子是金币的小树。",
+      "text": "Un petit arbre avec des pièces d'or pour feuilles."
+    },
+    "NewYearsParty.Pieces.papercut.Name": {
+      "en": "Paper Cut Window Art",
+      "zh": "窗花",
+      "text": "Papier découpé pour fenêtre"
+    },
+    "NewYearsParty.Pieces.papercut.Description": {
+      "en": "Red paper cut into a fine pattern.",
+      "zh": "剪出精细图案的红纸。",
+      "text": "Du papier rouge découpé en motif fin."
+    },
+    "NewYearsParty.Pieces.papercut.Look3": {
+      "en": "Flower",
+      "zh": "花",
+      "text": "Fleur"
+    },
+    "NewYearsParty.Pieces.partytable.Name": {
+      "en": "Party Table",
+      "zh": "派对桌",
+      "text": "Table de fête"
+    },
+    "NewYearsParty.Pieces.partytable.Description": {
+      "en": "Snacks and drinks for the whole home.",
+      "zh": "招待全家的点心和饮料。",
+      "text": "Des amuse-gueules et des boissons pour toute la maison."
+    },
+    "NewYearsParty.Pieces.poppers.Name": {
+      "en": "Confetti on the Floor",
+      "zh": "满地彩纸",
+      "text": "Confettis au sol"
+    },
+    "NewYearsParty.Pieces.poppers.Description": {
+      "en": "What the floor looks like after midnight.",
+      "zh": "零点过后地板的样子。",
+      "text": "L'état du sol après minuit."
+    },
+    "NewYearsParty.Pieces.rockets.Name": {
+      "en": "Rocket Box",
+      "zh": "烟花箱",
+      "text": "Boîte de fusées"
+    },
+    "NewYearsParty.Pieces.rockets.Description": {
+      "en": "Shoots rockets that burst in the sky. Best outdoors.",
+      "zh": "发射升空绽放的烟花，最好放在户外。",
+      "text": "Tire des fusées qui éclatent dans le ciel. Mieux vaut la poser dehors."
+    },
+    "NewYearsParty.Pieces.rockets.Look1": {
+      "en": "Full Show",
+      "zh": "完整表演",
+      "text": "Spectacle complet"
+    },
+    "NewYearsParty.Pieces.rockets.Look2": {
+      "en": "Gold Willow",
+      "zh": "金柳",
+      "text": "Saule doré"
+    },
+    "NewYearsParty.Pieces.rockets.Look3": {
+      "en": "Lunar Red",
+      "zh": "新春红",
+      "text": "Rouge lunaire"
+    },
+    "NewYearsParty.Pieces.sparklers.Name": {
+      "en": "Sparklers",
+      "zh": "仙女棒",
+      "text": "Cierges magiques"
+    },
+    "NewYearsParty.Pieces.sparklers.Description": {
+      "en": "Light them and people nearby wave sparklers too.",
+      "zh": "点燃后，附近的人也会挥起仙女棒。",
+      "text": "Allumez-les et les gens à côté en agitent aussi."
+    },
+    "NewYearsParty.Pieces.sparklers.Look1": {
+      "en": "In a Jar",
+      "zh": "罐装",
+      "text": "En bocal"
+    },
+    "NewYearsParty.Pieces.sparklers.Look2": {
+      "en": "Heart",
+      "zh": "爱心",
+      "text": "Cœur"
+    },
+    "NewYearsParty.Pieces.sparklers.Look3": {
+      "en": "Star",
+      "zh": "星星",
+      "text": "Étoile"
+    },
+    "NewYearsParty.Pieces.sparklers.Look4": {
+      "en": "2027",
+      "zh": "2027",
+      "text": "2027"
+    },
+    "NewYearsParty.Pieces.streamers.Name": {
+      "en": "Ceiling Streamers",
+      "zh": "天花板彩带",
+      "text": "Serpentins de plafond"
+    },
+    "NewYearsParty.Pieces.streamers.Description": {
+      "en": "Paper streamers across the ceiling.",
+      "zh": "横挂在天花板上的纸彩带。",
+      "text": "Des serpentins en papier tendus au plafond."
+    },
+    "NewYearsParty.Pieces.tower.Name": {
+      "en": "Champagne Tower",
+      "zh": "香槟塔",
+      "text": "Pyramide de champagne"
+    },
+    "NewYearsParty.Pieces.tower.Description": {
+      "en": "Glasses stacked up and filled to the top.",
+      "zh": "层层叠起、倒得满满的酒杯。",
+      "text": "Des coupes empilées et remplies à ras bord."
+    },
+    "NewYearsParty.Pieces.wishes.Name": {
+      "en": "Resolutions Board",
+      "zh": "新年心愿板",
+      "text": "Tableau des résolutions"
+    },
+    "NewYearsParty.Pieces.wishes.Description": {
+      "en": "Plans for the new year, pinned to a board.",
+      "zh": "钉在板上的新年计划。",
+      "text": "Les projets de la nouvelle année, épinglés sur un tableau."
+    },
+    "NewYearsParty.Pieces.wishes.Look1": {
+      "en": "Survivor",
+      "zh": "幸存者",
+      "text": "Survivant"
+    },
+    "NewYearsParty.Pieces.wishes.Look2": {
+      "en": "Homebody",
+      "zh": "宅家派",
+      "text": "Casanier"
+    },
+    "NewYearsParty.Pieces.wreath.Name": {
+      "en": "Bauble Wreath",
+      "zh": "彩球花环",
+      "text": "Couronne de boules"
+    },
+    "NewYearsParty.Pieces.wreath.Description": {
+      "en": "A wreath of shiny balls.",
+      "zh": "闪亮彩球做的花环。",
+      "text": "Une couronne de boules brillantes."
+    },
+    "NewYearsParty.Papers.Wall.fireworks": {
+      "en": "Midnight Fireworks Wallpaper",
+      "zh": "午夜烟花墙纸",
+      "text": "Papier peint Feu d'artifice de minuit"
+    },
+    "NewYearsParty.Papers.Wall.stars": {
+      "en": "Gold Stars Wallpaper",
+      "zh": "金色星星墙纸",
+      "text": "Papier peint Étoiles dorées"
+    },
+    "NewYearsParty.Papers.Wall.stripes": {
+      "en": "Party Stripes Wallpaper",
+      "zh": "派对条纹墙纸",
+      "text": "Papier peint Rayures de fête"
+    },
+    "NewYearsParty.Papers.Wall.confetti": {
+      "en": "Confetti Wallpaper",
+      "zh": "彩纸屑墙纸",
+      "text": "Papier peint Confettis"
+    },
+    "NewYearsParty.Papers.Wall.clocks": {
+      "en": "Countdown Clocks Wallpaper",
+      "zh": "倒计时钟墙纸",
+      "text": "Papier peint Horloges"
+    },
+    "NewYearsParty.Papers.Wall.deco": {
+      "en": "Gold Fans Wallpaper",
+      "zh": "金色扇纹墙纸",
+      "text": "Papier peint Éventails dorés"
+    },
+    "NewYearsParty.Papers.Wall.clouds": {
+      "en": "Lucky Clouds Wallpaper",
+      "zh": "祥云墙纸",
+      "text": "Papier peint Nuages porte-bonheur"
+    },
+    "NewYearsParty.Papers.Wall.lanterns": {
+      "en": "Red Lanterns Wallpaper",
+      "zh": "红灯笼墙纸",
+      "text": "Papier peint Lanternes rouges"
+    },
+    "NewYearsParty.Papers.Wall.blossom": {
+      "en": "Plum Blossom Wallpaper",
+      "zh": "梅花墙纸",
+      "text": "Papier peint Prunier en fleurs"
+    },
+    "NewYearsParty.Papers.Wall.luck": {
+      "en": "Fortune Wallpaper",
+      "zh": "福字墙纸",
+      "text": "Papier peint Fortune"
+    },
+    "NewYearsParty.Papers.Wall.coins": {
+      "en": "Lucky Coins Wallpaper",
+      "zh": "铜钱墙纸",
+      "text": "Papier peint Pièces porte-bonheur"
+    },
+    "NewYearsParty.Papers.Wall.fish": {
+      "en": "Lucky Fish Wallpaper",
+      "zh": "锦鲤墙纸",
+      "text": "Papier peint Poissons porte-bonheur"
+    },
+    "NewYearsParty.Papers.Floor.decotile": {
+      "en": "Gold Fan Tile",
+      "zh": "金扇瓷砖",
+      "text": "Carrelage Éventails dorés"
+    },
+    "NewYearsParty.Papers.Floor.startile": {
+      "en": "Star Tile",
+      "zh": "星星瓷砖",
+      "text": "Carrelage Étoiles"
+    },
+    "NewYearsParty.Papers.Floor.marble": {
+      "en": "Black and Gold Marble",
+      "zh": "黑金大理石",
+      "text": "Marbre noir et or"
+    },
+    "NewYearsParty.Papers.Floor.terrazzo": {
+      "en": "Confetti Terrazzo",
+      "zh": "彩屑水磨石",
+      "text": "Terrazzo Confettis"
+    },
+    "NewYearsParty.Papers.Floor.fretcarpet": {
+      "en": "Red Fret Carpet",
+      "zh": "回纹红地毯",
+      "text": "Moquette rouge à grecques"
+    },
+    "NewYearsParty.Papers.Floor.peony": {
+      "en": "Peony Carpet",
+      "zh": "牡丹地毯",
+      "text": "Moquette Pivoines"
+    },
+    "NewYearsParty.Papers.Floor.redwood": {
+      "en": "Red Wood",
+      "zh": "红木地板",
+      "text": "Bois rouge"
+    },
+    "NewYearsParty.Papers.Floor.jade": {
+      "en": "Jade Tile",
+      "zh": "玉石瓷砖",
+      "text": "Carrelage de jade"
+    },
+    "NewYearsParty.config.Prices.CostPercent": {
+      "en": "What this mod's decorations cost in scraps, as a percent. 50 is half price and 200 is double. Each scrap in the price stays between 1 and 99.",
+      "zh": "本模组的装饰品需要多少废料，按百分比计。50 是半价，200 是双倍。每种废料最少 1 个，最多 99 个。",
+      "text": "Ce que les décorations de ce mod coûtent en matériaux de récupération, en pourcentage. 50 pour moitié prix, 200 pour le double. Chaque matériau reste entre 1 et 99."
+    },
+    "NewYearsParty.config.Prices.WallpaperScraps": {
+      "en": "How much Scrap Paper each wall costs when you put up one of this mod's wallpapers. 0 makes them free.",
+      "zh": "贴本模组的墙纸时，每面墙需要多少个纸片。0 表示免费。",
+      "text": "Combien de bouts de papier coûte chaque mur quand vous posez un papier peint de ce mod. 0 les rend gratuits."
+    },
+    "NewYearsParty.config.Prices.FloorScraps": {
+      "en": "How many Wood Chips each floor costs when you lay one of this mod's floors. 0 makes them free.",
+      "zh": "铺本模组的地板时，每块地板需要多少个木片。0 表示免费。",
+      "text": "Combien de copeaux de bois coûte chaque sol quand vous posez un sol de ce mod. 0 les rend gratuits."
+    },
+    "NewYearsParty.config.Fireworks.FountainSeconds": {
+      "en": "How many seconds a fountain burns once you light it.",
+      "zh": "喷花烟花点燃后燃烧多少秒。",
+      "text": "Pendant combien de secondes une fontaine brûle une fois allumée."
+    },
+    "NewYearsParty.config.Fireworks.SparklerSeconds": {
+      "en": "How many seconds the sparklers burn once you light them. People nearby wave theirs for as long.",
+      "zh": "仙女棒点燃后燃烧多少秒。附近的人也会挥舞同样长的时间。",
+      "text": "Pendant combien de secondes les cierges magiques brûlent une fois allumés. Les gens à côté agitent les leurs aussi longtemps."
+    },
+    "NewYearsParty.config.Fireworks.SparkPercent": {
+      "en": "How many sparks the fireworks draw, as a percent. Lower it if the game slows down while they burn.",
+      "zh": "烟花画出多少火花，按百分比计。放烟花时游戏变卡，可以调低。",
+      "text": "Combien d'étincelles les feux d'artifice affichent, en pourcentage. Baissez-le si le jeu ralentit pendant qu'ils brûlent."
+    },
+    "NewYearsParty.config.Fireworks.Volume": {
+      "en": "How loud the fireworks are, as a percent. The game's sound effects volume changes them too. 0 is silent.",
+      "zh": "烟花的音量，按百分比计。也会受游戏音效音量影响。0 为静音。",
+      "text": "Le volume des feux d'artifice, en pourcentage. Le volume des effets sonores du jeu compte aussi. 0 coupe le son."
+    },
+    "NewYearsParty.config.Sparklers.PeopleWave": {
+      "en": "People at home who stand near lit sparklers wave sparklers of their own. It is only for show and does not interrupt what they are doing.",
+      "zh": "家里的人站在点燃的仙女棒附近时，会拿起自己的仙女棒挥舞。只是动作效果，不会打断他们正在做的事。",
+      "text": "Les gens de la maison qui se tiennent près de cierges magiques allumés en agitent aussi. C'est juste pour le spectacle et n'interrompt pas ce qu'ils font."
+    },
+    "NewYearsParty.config.Sparklers.WaveMeters": {
+      "en": "How close people have to be to lit sparklers to join in, in meters.",
+      "zh": "离点燃的仙女棒多近的人会一起挥舞，单位是米。",
+      "text": "À quelle distance des cierges magiques allumés les gens se joignent à la fête, en mètres."
+    },
+    "NewYearsParty.config.MirrorBall.LightPercent": {
+      "en": "How bright the spots of light from the mirror ball are, as a percent. 0 turns them off.",
+      "zh": "镜面球投出的光点有多亮，按百分比计。0 为关闭。",
+      "text": "La luminosité des taches de lumière de la boule à facettes, en pourcentage. 0 les éteint."
+    },
+    "NewYearsParty.config.FurnitureLooks.Enabled": {
+      "en": "Adds two New Year looks for 16 kinds of furniture to the Renovation tab of Planning Mode. They are free. Turning this off puts the furniture in your home back to its normal look.",
+      "zh": "在规划模式的「装修」页签里，为 16 种家具添加两套新年外观，免费使用。关掉此项后，家里的家具会恢复原来的外观。",
+      "text": "Ajoute dans l'onglet Rénovation du mode Planification deux apparences du Nouvel An pour 16 types de meubles. Elles sont gratuites. Si vous désactivez ceci, les meubles de votre maison reprennent leur apparence normale."
+    },
+    "NewYearsParty.config.Uninstall.UninstallPrep": {
+      "en": "Turn this on before you remove New Year's Party, then load your save. This mod's wallpapers, floors and furniture looks go back to normal. Decorations you placed are saved as the game's Yoga Mats and Collage Photo Frames, so they are already safe. Then save the game, quit, and remove NewYearsParty.dll. LogOutput.log lists what was changed. Turning this off again does not bring the wallpapers, floors and looks back.",
+      "zh": "移除新年派对模组之前请先打开此项，然后读取存档。本模组的墙纸、地板和家具外观会恢复原样。摆好的装饰品本来就按游戏里的瑜伽垫和拼贴相框保存，不受影响。然后存档、退出游戏，再删除 NewYearsParty.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，墙纸、地板和外观也不会变回来。",
+      "text": "Activez ceci avant de retirer New Year's Party, puis chargez votre sauvegarde. Les papiers peints, les sols et les apparences de meubles de ce mod redeviennent normaux. Les décorations posées sont enregistrées comme des tapis de yoga et des cadres photo collage du jeu, donc elles ne risquent rien. Ensuite, enregistrez la partie, quittez et supprimez NewYearsParty.dll. LogOutput.log liste ce qui a changé. Désactiver ceci ne ramène pas les papiers peints, les sols et les apparences."
+    }
+  }
+}

@@ -123,12 +123,16 @@ The game saves each decoration as a Yoga Mat or a Collage Photo Frame, and the m
 
 Then delete `NewYearsParty.dll` from the `BepInEx\plugins` folder. To remove its settings too, also delete `com.dev.survivallog.newyearsparty.cfg` from `BepInEx\config`.
 
+## Languages
+
+The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The names and descriptions of the decorations follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
+
 ## Requirements
 
 - Survival Log 1.3.26018.
 - BepInEx for Survival Log.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.56.0 or newer.
-- [Home Decor](https://github.com/AnExiledDev/SurvivalLog-HomeDecor) 0.5.0 or newer. It has the decoration screen. New Year's Party does not load without it.
+- [Home Decor](https://github.com/AnExiledDev/SurvivalLog-HomeDecor) 0.5.1 or newer. It has the decoration screen. New Year's Party does not load without it.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen.
 - Optional: [Floor Plan](https://www.nexusmods.com/survivallog/mods/158). With 0.9.0 or newer, you can put decorations anywhere, and small ones can stand on tables and shelves.
 

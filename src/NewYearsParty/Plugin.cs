@@ -21,7 +21,7 @@ namespace NewYearsParty;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.newyearsparty";
-    internal const string Version = "0.1.0";
+    internal const string Version = "0.1.1";
 
     /// <summary>Exiled's Toolkit: live settings and safe reads of the game.</summary>
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
@@ -29,7 +29,7 @@ public sealed class Plugin : BasePlugin
 
     /// <summary>Home Decor puts the pieces on its decoration screen, places them and keeps them safe in saves.</summary>
     private const string HomeDecorGuid = "com.dev.survivallog.homedecor";
-    private const string HomeDecorVersion = ">=0.5.0";
+    private const string HomeDecorVersion = ">=0.5.1";
 
     public override void Load()
     {

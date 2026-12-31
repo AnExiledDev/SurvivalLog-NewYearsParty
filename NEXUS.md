@@ -17,6 +17,7 @@ New Year's Party adds decorations, fireworks and wallpapers for New Year and Chi
 [*][b]Only scraps[/b]: the decorations and wallpapers cost scraps like Scrap Paper and Broken Glass. Take a decoration back and you get all of its materials back.[/*]
 [*][b]Settings[/b]: you set the prices, how long the fireworks burn, how loud they are, how many sparks they draw and how bright the mirror ball is.[/*]
 [*][b]Safe to remove[/b]: the game saves each decoration as a Yoga Mat or a Collage Photo Frame, so a save still loads without the mod. Before you remove it, turn on the UninstallPrep setting and load your save. The wallpapers, floors and furniture looks go back to normal. Then save, quit and delete NewYearsParty.dll.[/*]
+[*][b]Seven languages[/b]: English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The names and descriptions of the decorations follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [size=5]How to place the decorations[/size]
@@ -30,7 +31,7 @@ Open Planning Mode, press Decorate in the bottom right corner and open the New Y
 [*]Survival Log 1.3.26018. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.56.0 or newer.[/*]
-[*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]Home Decor[/url] 0.5.0 or newer. It has the decoration screen. New Year's Party does not load without it.[/*]
+[*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]Home Decor[/url] 0.5.1 or newer. It has the decoration screen. New Year's Party does not load without it.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 0.9.0 or newer. With it, you can put decorations anywhere, hang the lanterns and the mirror ball from the ceiling, and stand small pieces on tables and shelves.[/*]
 [/list]
@@ -70,6 +71,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-NewYearsP
 [*][b]只用废料[/b]：装饰和墙纸只需要纸片、碎玻璃这类废料。收回装饰时，材料全部返还。[/*]
 [*][b]设置[/b]：价格、烟花燃烧时间、音量、火花数量和镜面球的亮度都由你决定。[/*]
 [*][b]可以放心移除[/b]：游戏会把每件装饰存成瑜伽垫或拼贴相框，所以移除本模组后存档仍能读取。移除前请先打开 UninstallPrep 设置并读取存档，墙纸、地板和家具外观会恢复原样。然后存档、退出，再删除 NewYearsParty.dll。[/*]
+[*][b]七种语言[/b]：英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译。装饰的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
 [/list]
 
 [size=5]怎么摆放[/size]
@@ -82,7 +84,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-NewYearsP
 [*]Survival Log 1.3.26018。游戏更新后，在模组更新前可能无法使用。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.56.0 或更新版本。[/*]
-[*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]家居装饰（Home Decor）[/url] 0.5.0 或更新版本。装饰界面由它提供，没有它本模组不会加载。[/*]
+[*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]家居装饰（Home Decor）[/url] 0.5.1 或更新版本。装饰界面由它提供，没有它本模组不会加载。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/158]户型规划（Floor Plan）[/url] 0.9.0 或更新版本。装了它，装饰可以放在任意位置，灯笼和镜面球能挂到天花板上，小件还能放在桌子和架子上。[/*]
 [/list]
