@@ -86,7 +86,9 @@ internal static class FurnitureLooks
     {
         if (Looks.Theme(__1) == null) return true;
 
-        __result = Looks.Of(StockResName(__instance, __0), __1) != null;
+        // The game asks this for each saved look when it loads a home. While the looks are off, no is the answer that
+        // gives the furniture its normal look.
+        __result = IsOffered && Looks.Of(StockResName(__instance, __0), __1) != null;
 
         return false;
     }

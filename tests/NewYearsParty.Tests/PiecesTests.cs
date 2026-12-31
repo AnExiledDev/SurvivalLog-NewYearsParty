@@ -71,4 +71,11 @@ public class PiecesTests
     [InlineData("20001:1", 10, "20001:1")]
     public void The_price_setting_scales_the_scraps_and_never_makes_a_piece_free(string materials, int percent, string expected) =>
         Assert.Equal(expected, Cost.Of(materials, percent));
+
+    [Theory]
+    [InlineData(7, 2, 3)]
+    [InlineData(1, 2, 0)]
+    [InlineData(0, 0, Papers.FreeCount)]
+    public void Scraps_pay_for_wallpaper_and_a_price_of_0_is_free(int scraps, int price, int count) =>
+        Assert.Equal(count, Papers.CountFor(scraps, price));
 }

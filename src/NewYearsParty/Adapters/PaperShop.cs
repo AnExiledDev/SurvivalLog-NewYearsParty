@@ -17,9 +17,6 @@ internal static class PaperShop
     private const int ScrapPaper = 20001;
     private const int WoodChips = 20005;
 
-    /// <summary>What the game itself answers while its free build cheat is on.</summary>
-    private const int FreeCount = 5;
-
     private static PatchKit? _hooks;
 
     public static void Apply(PatchKit hooks)
@@ -36,7 +33,7 @@ internal static class PaperShop
     {
         if (Papers.OfItem(__2) is not { } paper) return true;
 
-        __result = GmFreeBuild.Enabled ? FreeCount : Held(__0, __1, paper) / Options.ScrapsFor(paper);
+        __result = Papers.CountFor(Held(__0, __1, paper), GmFreeBuild.Enabled ? 0 : Options.ScrapsFor(paper));
 
         return false;
     }

@@ -31,6 +31,9 @@ public sealed record Paper(int Number, PaperKind Kind, string Key, float Smoothn
 /// <summary>Every wallpaper and floor. The ids are in saves, so each keeps its number for good.</summary>
 public static class Papers
 {
+    /// <summary>What the game itself answers while its free build cheat is on.</summary>
+    public const int FreeCount = 5;
+
     public static readonly IReadOnlyList<Paper> All = new Paper[]
     {
         new(0, PaperKind.Wall, "fireworks", 0.15f, new Phrase("Midnight Fireworks Wallpaper", "午夜烟花墙纸")),
@@ -60,4 +63,7 @@ public static class Papers
 
     public static Paper? OfItem(int item) => ByItem.GetValueOrDefault(item);
     public static Paper? OfStyle(int style) => ByStyle.GetValueOrDefault(style);
+
+    /// <summary>How many walls or floors the scraps pay for. A price of 0 is free.</summary>
+    public static int CountFor(int scraps, int price) => price <= 0 ? FreeCount : scraps / price;
 }

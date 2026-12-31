@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.ExceptionServices;
 using ExiledToolkit.Game;
 using GameCore.HotUpdate;
 using GameCore.HotUpdate.Battle.Logic;
@@ -43,6 +44,8 @@ internal static class SparklerPeople
             }
         }
 
+        Exception? failure = null;
+
         foreach (var (id, person) in People)
         {
             if (person.IsGone || person.IsDone)
@@ -56,27 +59,32 @@ internal static class SparklerPeople
             {
                 person.Step(hasSparklers && IsNear(burning, person.At), seconds);
             }
-            catch (Exception)
+            catch (Exception ex)
             {
+                // The others keep waving, and this one is let go below.
+                failure ??= ex;
                 Done.Add(id);
                 CantWave.Add(id);
 
-                throw;
+                continue;
             }
-            finally
-            {
-                if (person.IsDone && !Done.Contains(id)) Done.Add(id);
-            }
+
+            if (person.IsDone) Done.Add(id);
         }
 
         foreach (var id in Done) Drop(id);
 
         Done.Clear();
+
+        if (failure != null) ExceptionDispatchInfo.Throw(failure);
     }
 
     public static void Forget(long agent)
     {
         if (People.Count > 0) Drop(agent);
+
+        // The id can belong to someone else in another save.
+        CantWave.Remove(agent);
     }
 
     private static void Drop(long id)
