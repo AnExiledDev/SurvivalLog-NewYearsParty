@@ -1,6 +1,6 @@
 Title: New Year's Party (BepInEx mod)
 Preview: images/new-years-party-steam.png
-Required items: Exiled's Toolkit (3857695440), Mod Manager (3857707463) and Home Decor (3867554872). Floor Plan (3861108391) is optional, so it is not on the list.
+Required items: Exiled's Toolkit (3857695440), Mod Manager (3857707463), Home Decor (3867554872) and Floor Plan (3861108391).
 
 Description (Steam BBCode):
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972][img]https://sldb.core-directive.com/media/steam/needs-bepinex.png?v=2[/img][/url]
@@ -11,7 +11,7 @@ Description (Steam BBCode):
 [h2]Before you subscribe[/h2]
 [list]
 [*]This is a BepInEx mod. Install BepInEx 6 first with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972]this guide[/url]. The game's mod menu can't load it.[/*]
-[*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.56.0 or later, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3867554872]Home Decor[/url] 0.5.1 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later. Home Decor has the screen you place the decorations from. Mod Manager also lets you change the settings in game.[/*]
+[*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.56.0 or later, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3867554872]Home Decor[/url] 0.5.1 or later, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861108391]Floor Plan[/url] 0.8.5 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later. Home Decor has the screen you place the decorations from. Mod Manager also lets you change the settings in game.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*]Mod Manager installs this mod when you subscribe and removes it when you unsubscribe. Before you unsubscribe, read Uninstall below.[/*]
 [*]Made for Survival Log 1.3.26018. A game update can break it until the mod is updated.[/*]
@@ -28,7 +28,7 @@ New Year's Party adds decorations, fireworks and wallpapers for New Year and Chi
 [*][b]12 wallpapers and 8 floors:[/b] They are in the Renovation tab of Planning Mode.[/*]
 [*][b]Looks for your furniture:[/b] 16 kinds of furniture get a Midnight look and a Chinese New Year look. They are free, and you can switch back at any time.[/*]
 [*][b]Only scraps:[/b] The decorations and wallpapers cost scraps. Take a decoration back and you get its materials back.[/*]
-[*][b]Place them anywhere:[/b] With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861108391]Floor Plan[/url] 0.9.0 or later, decorations go anywhere, and the lanterns and the mirror ball hang from the ceiling. Without it they go on the furniture spots of your home.[/*]
+[*][b]Place them anywhere:[/b] Decorations go anywhere on the floor, wall or ceiling they are made for. The lanterns and the mirror ball hang from the ceiling.[/*]
 [*][b]Settings:[/b] Prices, burn time, volume, sparks and how bright the mirror ball is.[/*]
 [*][b]Seven languages:[/b] English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The game has no French pack, so French covers only the mod's settings.[/*]
 [/list]
@@ -55,7 +55,7 @@ For bugs, send BepInEx\LogOutput.log.
 [h2]简体中文[/h2]
 [list]
 [*]这是一个 BepInEx 模组。请先按[url=https://sldb.core-directive.com/zh/mods/install/]这篇教程[/url]安装 BepInEx 6。游戏的模组菜单无法加载它。[/*]
-[*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.56.0 或更高版本、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3867554872]家居装饰（Home Decor）[/url] 0.5.1 或更高版本和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本。装饰要从家居装饰的界面里摆放。Mod Manager 还可以让你在游戏里修改设置。[/*]
+[*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.56.0 或更高版本、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3867554872]家居装饰（Home Decor）[/url] 0.5.1 或更高版本、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861108391]户型规划（Floor Plan）[/url] 0.8.5 或更高版本和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本。装饰要从家居装饰的界面里摆放。Mod Manager 还可以让你在游戏里修改设置。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
 [*]Mod Manager 会在你订阅时自动安装本模组，取消订阅时自动移除。取消订阅前，请先看下面的「卸载」。[/*]
 [*]适用于 Survival Log 1.3.26018。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
@@ -72,7 +72,7 @@ For bugs, send BepInEx\LogOutput.log.
 [*][b]12 种墙纸和 8 种地板：[/b]都在规划模式的「装修」页签里。[/*]
 [*][b]家具新外观：[/b]16 种家具各有午夜和春节两套外观，免费使用，随时可以换回来。[/*]
 [*][b]只用废料：[/b]装饰和墙纸只需要废料，收回装饰时材料全部返还。[/*]
-[*][b]随处摆放：[/b]装了[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861108391]户型规划（Floor Plan）[/url] 0.9.0 或更高版本，装饰可以放在任意位置，灯笼和镜面球能挂到天花板上。没有它就放在家里的家具位上。[/*]
+[*][b]随处摆放：[/b]装饰可以放在它适合的地面、墙面或天花板的任意位置，灯笼和镜面球能挂到天花板上。[/*]
 [*][b]设置：[/b]价格、烟花燃烧时间、音量、火花数量和镜面球的亮度都能调。[/*]
 [*][b]七种语言：[/b]英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译。游戏没有法语翻译包，所以只有本模组的设置会显示法语。[/*]
 [/list]

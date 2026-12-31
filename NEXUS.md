@@ -33,13 +33,13 @@ Open Planning Mode, press Decorate in the bottom right corner and open the New Y
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.56.0 or newer.[/*]
 [*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]Home Decor[/url] 0.5.1 or newer. It has the decoration screen. New Year's Party does not load without it.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does.[/*]
-[*]Optional: [url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 0.9.0 or newer. With it, you can put decorations anywhere, hang the lanterns and the mirror ball from the ceiling, and stand small pieces on tables and shelves.[/*]
+[*][url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 0.8.5 or newer. Home Decor needs it to load. It lets you put decorations anywhere on the surface they are made for, and hang the lanterns and the mirror ball from the ceiling.[/*]
 [/list]
 
 [size=5]Installation[/size]
 [list=1]
 [*]Install [url=https://www.nexusmods.com/survivallog/mods/12]BepInEx[/url] [i](if no other mods were installed before, start the game once so BepInEx finishes setup, then quit)[/i].[/*]
-[*]Install [url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] and [url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]Home Decor[/url].[/*]
+[*]Install [url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url], [url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] and [url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]Home Decor[/url].[/*]
 [*]Download the zip from the Files tab.[/*]
 [*]Extract it into the game folder (the folder with [font=Courier New]SurvivalLog.exe[/font]). The zip holds a BepInEx folder, so the DLL lands in the right place. When asked, merge the folders. The result should be:
 [code]C:\Program Files (x86)\Steam\steamapps\common\Survival Log\BepInEx\plugins\NewYearsParty.dll[/code][/*]
@@ -86,13 +86,13 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-NewYearsP
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.56.0 或更新版本。[/*]
 [*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]家居装饰（Home Decor）[/url] 0.5.1 或更新版本。装饰界面由它提供，没有它本模组不会加载。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明。[/*]
-[*]可选：[url=https://www.nexusmods.com/survivallog/mods/158]户型规划（Floor Plan）[/url] 0.9.0 或更新版本。装了它，装饰可以放在任意位置，灯笼和镜面球能挂到天花板上，小件还能放在桌子和架子上。[/*]
+[*][url=https://www.nexusmods.com/survivallog/mods/158]户型规划（Floor Plan）[/url] 0.8.5 或更新版本。家居装饰需要它才能加载。有了它，装饰可以摆在适合的墙面、地面或天花板上的任意位置，灯笼和镜面球能挂到天花板上。[/*]
 [/list]
 
 [size=5]安装[/size]
 [list=1]
 [*]安装 [url=https://www.nexusmods.com/survivallog/mods/12]BepInEx[/url] [i]（如果之前没有装过其他模组，先启动一次游戏，让 BepInEx 完成初始化，然后退出）[/i]。[/*]
-[*]安装 [url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 和 [url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]Home Decor[/url]。[/*]
+[*]安装 [url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url]、[url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 和 [url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]Home Decor[/url]。[/*]
 [*]在「文件」页下载压缩包。[/*]
 [*]把压缩包解压到游戏目录（[font=Courier New]SurvivalLog.exe[/font] 所在的文件夹）。压缩包里带有 BepInEx 文件夹，DLL 会自动放到正确位置。如果提示合并文件夹，选择合并。结果应为：
 [code]C:\Program Files (x86)\Steam\steamapps\common\Survival Log\BepInEx\plugins\NewYearsParty.dll[/code][/*]

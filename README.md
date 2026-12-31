@@ -14,7 +14,7 @@ This mod uses the decoration screen of [Home Decor](https://github.com/AnExiledD
 
 They only cost scraps. To take one back, click it while the screen is open, and you get its materials back.
 
-Without [Floor Plan](https://www.nexusmods.com/survivallog/mods/158), decorations go on the furniture spots of your home. With it you can put them anywhere, and hang the lanterns, the streamers and the mirror ball from the ceiling.
+You can put them anywhere on the surface they are made for, and hang the lanterns, the streamers and the mirror ball from the ceiling. [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) does the placing. Pieces listed below for a table or the floor go on the floor for now. Standing them on tables and shelves needs Floor Plan 0.9.0, which isn't out yet.
 
 ## Fireworks
 
@@ -134,12 +134,12 @@ The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.56.0 or newer.
 - [Home Decor](https://github.com/AnExiledDev/SurvivalLog-HomeDecor) 0.5.1 or newer. It has the decoration screen. New Year's Party does not load without it.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen.
-- Optional: [Floor Plan](https://www.nexusmods.com/survivallog/mods/158). With 0.9.0 or newer, you can put decorations anywhere, and small ones can stand on tables and shelves.
+- [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer. Home Decor needs it to load.
 
 ## Install
 
 1. Install the [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12) (if no other mods were installed before, start the game once so BepInEx finishes setup, then quit).
-2. Install Exiled's Toolkit and Home Decor.
+2. Install Exiled's Toolkit, Floor Plan and Home Decor.
 3. Download `NewYearsParty-x.y.z.zip` from the [latest release](https://github.com/AnExiledDev/SurvivalLog-NewYearsParty/releases/latest) and extract it into the game folder (the folder with `SurvivalLog.exe`). It puts `NewYearsParty.dll` in `BepInEx/plugins`.
 
 ## Configuration
