@@ -21,7 +21,7 @@ namespace NewYearsParty;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.newyearsparty";
-    internal const string Version = "0.1.1";
+    internal const string Version = "0.1.2";
 
     /// <summary>Exiled's Toolkit: live settings and safe reads of the game.</summary>
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";

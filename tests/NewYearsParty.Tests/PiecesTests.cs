@@ -53,6 +53,19 @@ public class PiecesTests
         Assert.All(Papers.All, paper => Assert.InRange(paper.ItemId, 500000, 539999));
     }
 
+    /// <summary>One flat color packs into about 2 KB, and washes the red paper out to pale pink.</summary>
+    [Theory]
+    [InlineData("lantern_0")]
+    [InlineData("lantern_1")]
+    [InlineData("lantern_2")]
+    [InlineData("lanternrow_0")]
+    public void A_lantern_glows_in_the_colors_of_its_paper(string name)
+    {
+        var model = PieceFile.Read(File.ReadAllBytes(Path.Combine(Assets, name + ".piece")));
+
+        Assert.True(model.Pictures["glow"].Length > 10_000, $"{name} has a glow of {model.Pictures["glow"].Length} bytes");
+    }
+
     // The mirror ball turns round its middle. Without the moving part it would hang still.
     [Fact]
     public void Only_the_mirror_balls_have_a_part_that_moves()

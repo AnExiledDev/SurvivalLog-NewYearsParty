@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.1
+## 0.1.2
 
 - First version, made for Survival Log 1.3.26018. Needs Exiled's Toolkit 0.56.0 and Home Decor 0.5.1 or newer.
 - Adds 41 decorations for New Year and Chinese New Year, many of them in several looks. They are in the New Year tab of Home Decor's decoration screen and only cost scraps.
