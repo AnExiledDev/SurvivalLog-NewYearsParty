@@ -31,9 +31,9 @@ Open Planning Mode, press Decorate in the bottom right corner and open the New Y
 [*]Survival Log 1.3.26018. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.56.0 or newer.[/*]
-[*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]Home Decor[/url] 0.5.1 or newer. It has the decoration screen. New Year's Party does not load without it.[/*]
+[*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]Home Decor[/url] 0.5.2 or newer. It has the decoration screen. New Year's Party does not load without it.[/*]
+[*][url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 0.8.5 or newer. Home Decor needs it to load. It lets you put decorations anywhere on the surface they are made for, and hang the lanterns, streamers and mirror ball from the ceiling.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does.[/*]
-[*][url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 0.8.5 or newer. Home Decor needs it to load. It lets you put decorations anywhere on the surface they are made for, and hang the lanterns and the mirror ball from the ceiling.[/*]
 [/list]
 
 [size=5]Installation[/size]
@@ -84,9 +84,9 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-NewYearsP
 [*]Survival Log 1.3.26018。游戏更新后，在模组更新前可能无法使用。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.56.0 或更新版本。[/*]
-[*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]家居装饰（Home Decor）[/url] 0.5.1 或更新版本。装饰界面由它提供，没有它本模组不会加载。[/*]
+[*][url=https://github.com/AnExiledDev/SurvivalLog-HomeDecor]家居装饰（Home Decor）[/url] 0.5.2 或更新版本。装饰界面由它提供，没有它本模组不会加载。[/*]
+[*][url=https://www.nexusmods.com/survivallog/mods/158]户型规划（Floor Plan）[/url] 0.8.5 或更新版本。家居装饰需要它才能加载。有了它，装饰可以摆在适合的墙面、地面或天花板上的任意位置，灯笼、彩带和镜面球能挂到天花板上。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明。[/*]
-[*][url=https://www.nexusmods.com/survivallog/mods/158]户型规划（Floor Plan）[/url] 0.8.5 或更新版本。家居装饰需要它才能加载。有了它，装饰可以摆在适合的墙面、地面或天花板上的任意位置，灯笼和镜面球能挂到天花板上。[/*]
 [/list]
 
 [size=5]安装[/size]

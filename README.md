@@ -14,7 +14,7 @@ This mod uses the decoration screen of [Home Decor](https://github.com/AnExiledD
 
 They only cost scraps. To take one back, click it while the screen is open, and you get its materials back.
 
-You can put them anywhere on the surface they are made for, and hang the lanterns, the streamers and the mirror ball from the ceiling. [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) does the placing. Pieces listed below for a table or the floor go on the floor for now. Standing them on tables and shelves needs Floor Plan 0.9.0, which isn't out yet.
+You can put them anywhere on the surface they are made for, and hang the lanterns, the streamers and the mirror ball from the ceiling. [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) is what lets you do that. Pieces listed below for a table or the floor go on the floor for now. Standing them on tables and shelves needs Floor Plan 0.9.0, which isn't out yet.
 
 ## Fireworks
 
@@ -132,9 +132,9 @@ The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish
 - Survival Log 1.3.26018.
 - BepInEx for Survival Log.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.56.0 or newer.
-- [Home Decor](https://github.com/AnExiledDev/SurvivalLog-HomeDecor) 0.5.1 or newer. It has the decoration screen. New Year's Party does not load without it.
-- Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen.
+- [Home Decor](https://github.com/AnExiledDev/SurvivalLog-HomeDecor) 0.5.2 or newer. It has the decoration screen. New Year's Party does not load without it.
 - [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer. Home Decor needs it to load.
+- Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen.
 
 ## Install
 
