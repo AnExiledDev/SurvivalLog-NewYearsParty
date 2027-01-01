@@ -42,6 +42,9 @@ internal static class PieceModel
 
     private static readonly Look[] Looks = Pieces.All.Select(look => new Look(look)).ToArray();
 
+    /// <summary>The pieces the map being loaded uses. Built and cleared at each load.</summary>
+    private static readonly HashSet<Look> OnThisMap = new();
+
     /// <summary>What the stock wall light shines on, for the lights this mod adds.</summary>
     public static int LightMask { get; private set; } = ~0;
     public static int LightLayers { get; private set; } = 1;
@@ -58,6 +61,7 @@ internal static class PieceModel
 
         hooks.Patch(typeof(PieceModel), typeof(BattleResource), "LoadOfficialPrefab", new[] { typeof(string) }, prefix: nameof(GiveOurModel), consequence: ifMissed);
         hooks.Patch(typeof(PieceModel), typeof(PreLoaderDataExtension), "AddChild", prefix: nameof(SkipPreloadingOurModel), consequence: ifMissed);
+        hooks.Patch(typeof(PieceModel), typeof(BattleShowWorld), "Initialize", new[] { typeof(GameSaveData), typeof(GameMode) }, prefix: nameof(BuildWhileLoading), consequence: "a piece's model is built when the game first shows it, which can freeze the game for a moment");
     }
 
     /// <summary>The look whose prefab is at <paramref name="path"/>, or null.</summary>
@@ -78,10 +82,31 @@ internal static class PieceModel
         return false;
     }
 
-    /// <summary>The game preloads every furniture prefab a level uses from its asset bundles, and ours are in none.</summary>
-    private static bool SkipPreloadingOurModel(string __1) => LookAt(__1) == null;
+    /// <summary>
+    /// The game preloads every furniture prefab a level uses from its asset bundles, and ours are in none. The ones the
+    /// map uses are built while the loading screen is still up instead.
+    /// </summary>
+    private static bool SkipPreloadingOurModel(string __1)
+    {
+        if (LookAt(__1) is not { } look) return true;
 
-    /// <summary>Each model is built the first time the game asks for it, since few homes hold all of them.</summary>
+        OnThisMap.Add(look);
+
+        return false;
+    }
+
+    /// <summary>Runs behind the loading screen, after the preload list is made and before any piece is put up.</summary>
+    private static void BuildWhileLoading()
+    {
+        foreach (var look in OnThisMap) BuildNow(look);
+
+        OnThisMap.Clear();
+    }
+
+    /// <summary>
+    /// Each model is built the first time the game asks for it, since few homes hold all of them. The ones on the map
+    /// were built while it loaded, so this only builds a piece placed for the first time.
+    /// </summary>
     private static GameObject? BuildNow(Look look)
     {
         if (look.HasFailed) return null;

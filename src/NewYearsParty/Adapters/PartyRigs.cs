@@ -53,13 +53,33 @@ internal static class PartyRigs
         if (body != null) Burning[furniture] = new FireworkRig(model, body, look, Environment.TickCount ^ (int)furniture);
     }
 
-    /// <summary>Once a frame, after the game has moved everyone.</summary>
+    /// <summary>
+    /// Once a frame, after the game has moved everyone. One piece that fails is dropped, and the others go on. Plain
+    /// try and catch here, since a lambda would make garbage every frame.
+    /// </summary>
     public static void Animate()
     {
         var step = Mathf.Min(Time.deltaTime, LongestStep);
 
         foreach (var (key, ball) in Balls)
-            if (ball.IsGone || !Try(() => ball.Step(step))) GoneBalls.Add(key);
+        {
+            if (ball.IsGone)
+            {
+                GoneBalls.Add(key);
+
+                continue;
+            }
+
+            try
+            {
+                ball.Step(step);
+            }
+            catch (Exception ex)
+            {
+                Report(ex);
+                GoneBalls.Add(key);
+            }
+        }
 
         foreach (var key in GoneBalls)
         {
@@ -70,7 +90,24 @@ internal static class PartyRigs
         GoneBalls.Clear();
 
         foreach (var (key, fire) in Burning)
-            if (fire.IsOver || !Try(() => fire.Step(step))) GoneFires.Add(key);
+        {
+            if (fire.IsOver)
+            {
+                GoneFires.Add(key);
+
+                continue;
+            }
+
+            try
+            {
+                fire.Step(step);
+            }
+            catch (Exception ex)
+            {
+                Report(ex);
+                GoneFires.Add(key);
+            }
+        }
 
         foreach (var key in GoneFires)
         {
@@ -79,54 +116,67 @@ internal static class PartyRigs
         }
 
         GoneFires.Clear();
-        Try(() => SparklerPeople.Animate(Burning.Values, step));
+
+        try
+        {
+            SparklerPeople.Animate(Burning.Values, step);
+        }
+        catch (Exception ex)
+        {
+            Report(ex);
+        }
+
         FireSound.Update(Burning.Count > 0 || SparklerPeople.HasAny, Time.unscaledDeltaTime);
     }
 
     internal static AgentModel? ModelOf(long agent) => GameSingleton.Existing<BattleShowWorld>()?._AgentModelManager?.GetAgentModelByLogicInstanceId(agent);
 
-    private static void AfterSetup(AgentModel __instance) => Try(() =>
+    /// <summary>Runs for every piece of furniture the game sets up, so it makes no garbage.</summary>
+    private static void AfterSetup(AgentModel __instance)
     {
-        if (Pieces.Of(__instance.configId) is not { Kind.Key: "disco" } look || __instance.Obj == null) return;
+        try
+        {
+            if (Pieces.Of(__instance.configId) is not { Kind.Key: "disco" } look || __instance.Obj == null) return;
 
-        var body = __instance.Obj.transform.Find(PieceModel.ModelName);
-        var mover = body == null ? null : body.Find(PieceModel.MoverName);
+            var body = __instance.Obj.transform.Find(PieceModel.ModelName);
+            var mover = body == null ? null : body.Find(PieceModel.MoverName);
 
-        // Without its own model the piece looks like the stock one, and there is no ball to turn.
-        if (mover == null) return;
+            // Without its own model the piece looks like the stock one, and there is no ball to turn.
+            if (mover == null) return;
 
-        Remove(__instance.Obj.Pointer);
-        Balls[__instance.Obj.Pointer] = new BallRig(mover, look.Style);
-    });
+            Remove(__instance.Obj.Pointer);
+            Balls[__instance.Obj.Pointer] = new BallRig(mover, look.Style);
+        }
+        catch (Exception ex)
+        {
+            Report(ex);
+        }
+    }
 
-    private static void BeforeDestroy(AgentModel __instance) => Try(() =>
+    /// <summary>Runs for every model the game takes down, so it makes no garbage.</summary>
+    private static void BeforeDestroy(AgentModel __instance)
     {
-        if (Burning.Count > 0 && Burning.Remove(__instance.logicInstanceId, out var fire)) fire.Free();
-        if (Balls.Count > 0 && __instance.Obj != null) Remove(__instance.Obj.Pointer);
+        try
+        {
+            if (Burning.Count > 0 && Burning.Remove(__instance.logicInstanceId, out var fire)) fire.Free();
+            if (Balls.Count > 0 && __instance.Obj != null) Remove(__instance.Obj.Pointer);
 
-        SparklerPeople.Forget(__instance.logicInstanceId);
-    });
+            SparklerPeople.Forget(__instance.logicInstanceId);
+        }
+        catch (Exception ex)
+        {
+            Report(ex);
+        }
+    }
 
     private static void Remove(IntPtr body)
     {
         if (Balls.Remove(body, out var ball)) ball.Free();
     }
 
-    /// <summary>One piece that fails is dropped, and the others go on.</summary>
-    private static bool Try(Action step)
+    private static void Report(Exception ex)
     {
-        try
-        {
-            step();
-
-            return true;
-        }
-        catch (Exception ex)
-        {
-            if (Reported.Add(ex.GetType().FullName + ex.Message)) _log("a party effect stopped: " + ex);
-
-            return false;
-        }
+        if (Reported.Add(ex.GetType().FullName + ex.Message)) _log("a party effect stopped: " + ex);
     }
 }
 

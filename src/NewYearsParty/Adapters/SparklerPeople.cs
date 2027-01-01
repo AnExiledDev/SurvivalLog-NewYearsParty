@@ -29,9 +29,9 @@ internal static class SparklerPeople
 
     public static bool HasAny => People.Count > 0;
 
-    public static void Animate(IReadOnlyCollection<FireworkRig> burning, float seconds)
+    public static void Animate(Dictionary<long, FireworkRig>.ValueCollection burning, float seconds)
     {
-        var hasSparklers = Options.PeopleWave && burning.Any(fire => fire is { IsSparkler: true, IsBurning: true });
+        var hasSparklers = Options.PeopleWave && HasSparkler(burning);
 
         if (hasSparklers)
         {
@@ -92,7 +92,7 @@ internal static class SparklerPeople
         if (People.Remove(id, out var person)) person.Free();
     }
 
-    private static void Gather(IReadOnlyCollection<FireworkRig> burning)
+    private static void Gather(Dictionary<long, FireworkRig>.ValueCollection burning)
     {
         if (GameSingleton.Existing<BattleLogicWorld>()?._AgentManager is not { } agents) return;
 
@@ -103,7 +103,7 @@ internal static class SparklerPeople
         for (var i = 0; i < (others?.Count ?? 0); i++) Add(others![i], burning);
     }
 
-    private static void Add(BaseAgent agent, IReadOnlyCollection<FireworkRig> burning)
+    private static void Add(BaseAgent agent, Dictionary<long, FireworkRig>.ValueCollection burning)
     {
         var id = agent.InstanceId;
 
@@ -121,7 +121,16 @@ internal static class SparklerPeople
         if (Poser.IsStanding(bones)) People[id] = new WavingPerson(model, bones, (int)(id & 0xffff));
     }
 
-    private static bool IsNear(IReadOnlyCollection<FireworkRig> burning, Vector3 at)
+    // These run every frame. The collection is passed as its own type so foreach makes no garbage.
+    private static bool HasSparkler(Dictionary<long, FireworkRig>.ValueCollection burning)
+    {
+        foreach (var fire in burning)
+            if (fire is { IsSparkler: true, IsBurning: true }) return true;
+
+        return false;
+    }
+
+    private static bool IsNear(Dictionary<long, FireworkRig>.ValueCollection burning, Vector3 at)
     {
         foreach (var fire in burning)
         {

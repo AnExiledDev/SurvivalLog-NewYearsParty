@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Decorations you have put up get their models while the loading screen is up, so the game no longer stops for a moment the first time it shows one.
+- Fireworks, mirror balls and people with sparklers do less work each frame.
+
 ## 0.1.2
 
 - First version, made for Survival Log 1.3.26018. Needs Exiled's Toolkit 0.56.0 and Home Decor 0.5.1 or newer.
