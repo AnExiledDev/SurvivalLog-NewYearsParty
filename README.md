@@ -14,7 +14,7 @@ This mod uses the decoration screen of [Home Decor](https://github.com/AnExiledD
 
 They only cost scraps. To take one back, click it while the screen is open, and you get its materials back.
 
-You can put them anywhere on the surface they are made for, and hang the lanterns, the streamers and the mirror ball from the ceiling. [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) is what lets you do that. Pieces listed below for a table or the floor go on the floor for now. Standing them on tables and shelves needs Floor Plan 0.9.0, which isn't out yet.
+You can put them anywhere on the surface they are made for, and hang the lanterns, the streamers and the mirror ball from the ceiling. [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) is what lets you do that. Pieces listed below for a table or the floor go on the floor. With Floor Plan 0.9.0 or newer they can stand on tables and shelves too.
 
 ## Fireworks
 
